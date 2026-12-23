@@ -1,627 +1,572 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Gelisa Pace — IntelliMake Prusa XL learning center: simulate personalized metal-look business cards, factory automation, and what the printer can build." />
-  <title>Gelisa Pace | Prusa XL Card Studio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Gelisa Pace — IntelliMake Prusa XL learning center: simulate personalized metal-look business cards, factory automation, and what the printer can build." name="description"/>
+<title>Gelisa Pace | Prusa XL Card Studio</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
 </head>
-
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="Go to homepage">
-        <span class="brand-mark">GP</span>
-        <span class="brand-text">Gelisa Pace</span>
-      </a>
-
-      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#prusa-xl">Prusa XL</a>
-        <a class="prusa-nav" href="#card-studio">Card Studio</a>
-        <a href="#assembly-lab">Assembly Guide</a><a href="#immersive-floor">3D Floor</a><a href="#xl-anatomy">XL Anatomy</a><a href="#learning-arcade">Knowledge Arcade</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#live-cell">Live Factory Cell</a><a href="#factory-sim">Factory Sim</a>
-        <a href="#references-page">References</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  <div class="shift-controls" aria-label="Display and language controls"><button id="shift-mode" type="button" aria-pressed="false">☀ Day Shift</button><label>Language <select id="site-language" aria-label="Choose language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option></select></label></div></header>
-
-  <main>
-    <section id="home" class="hero section">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Industrial & Systems Engineering · IntelliMake S7</p>
-          <h1>
-            Explore the Prusa XL and IntelliMake factory through
-            <span>interactive engineering simulations.</span>
-          </h1>
-          <p class="hero-text">
+<header class="site-header">
+<div class="container nav-wrap">
+<a aria-label="Go to homepage" class="brand" href="#home">
+<span class="brand-mark">GP</span>
+<span class="brand-text">Gelisa Pace</span>
+</a>
+<button aria-expanded="false" aria-label="Open navigation" class="nav-toggle">
+<span></span><span></span><span></span>
+</button>
+<nav aria-label="Main navigation" class="nav-links"><a href="#training-center">Training Center</a>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#prusa-xl">M1 · Prusa XL</a><a href="#m2-operate">M2 · Operate</a><a href="#m3-program">M3 · Program</a>
+<a class="prusa-nav" href="#card-studio">Card Studio</a>
+<a href="#assembly-lab">Assembly Guide</a><a href="#immersive-floor">3D Floor</a><a href="#xl-anatomy">XL Anatomy</a><a href="#learning-arcade">Knowledge Arcade</a>
+<a href="#capabilities">Capabilities</a>
+<a href="#live-cell">Live Factory Cell</a><a href="#factory-sim">Factory Sim</a>
+<a href="#references-page">References</a>
+<a href="#contact">Contact</a>
+<a href="#agent-lab">M4 · Agentify</a></nav>
+</div>
+<div aria-label="Display and language controls" class="shift-controls"><button aria-pressed="false" id="shift-mode" type="button">☀ Day Shift</button><label>Language <select aria-label="Choose language" id="site-language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option></select></label></div></header>
+<main>
+<section class="hero section" id="home">
+<div class="container hero-grid">
+<div class="hero-copy reveal">
+<p class="eyebrow">Industrial &amp; Systems Engineering · IntelliMake S7</p>
+<h1>Learn, operate, program and agentify additive manufacturing.</h1>
+<p class="hero-text">
             This live learning center shows how the Original Prusa XL prints custom
             cards, fixtures, and multi-material parts — then hands the job to the
             IntelliMake factory for handling, laser marking, inspection, and shipping.
           </p>
-
-          <div class="hero-actions">
-            <a class="btn btn-gold" href="#card-studio">Design a Card</a>
-            <a class="btn btn-outline" href="#factory-sim">Run Factory Simulation</a>
-          </div>
-
-          <div class="hero-stats" aria-label="Professional focus areas">
-            <div>
-              <strong>IE</strong>
-              <span>Systems Thinking</span>
-            </div>
-            <div>
-              <strong>CI</strong>
-              <span>Continuous Improvement</span>
-            </div>
-            <div>
-              <strong>DA</strong>
-              <span>Digital Automation</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-card reveal">
-          <div class="gold-ring"></div>
-          <div class="hero-card-inner">
-            <span class="mini-label">Professional Focus</span>
-            <h2>Engineering Better Workflows</h2>
-            <p>
+<div class="hero-actions">
+<a class="btn btn-gold" href="#card-studio">Design a Card</a>
+<a class="btn btn-outline" href="#factory-sim">Run Factory Simulation</a>
+</div>
+<div aria-label="Professional focus areas" class="hero-stats">
+<div>
+<strong>IE</strong>
+<span>Systems Thinking</span>
+</div>
+<div>
+<strong>CI</strong>
+<span>Continuous Improvement</span>
+</div>
+<div>
+<strong>DA</strong>
+<span>Digital Automation</span>
+</div>
+</div>
+</div>
+<div class="hero-card reveal">
+<div class="gold-ring"></div>
+<div class="hero-card-inner">
+<span class="mini-label">Professional Focus</span>
+<h2>Engineering Better Workflows</h2>
+<p>
               Combining time studies, layout optimization, data analysis,
               automation concepts, and human-centered problem solving.
             </p>
-            <div class="focus-list">
-              <span>Process Optimization</span>
-              <span>Manufacturing Systems</span>
-              <span>Data Analysis</span>
-              <span>Digital Automation</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section section-dark">
-      <div class="container two-col">
-        <div class="section-heading reveal">
-          <p class="eyebrow">About Me</p>
-          <h2>Engineering with purpose.</h2>
-        </div>
-
-        <div class="about-copy reveal">
-          <p>
-            I am a rising senior studying Industrial & Systems Engineering. My interests
+<div class="focus-list">
+<span>Process Optimization</span>
+<span>Manufacturing Systems</span>
+<span>Data Analysis</span>
+<span>Digital Automation</span>
+</div>
+</div>
+</div>
+</div>
+</section><section class="section m2-section" id="training-center"><div class="container"><p class="eyebrow">INTELLIMAKE · STATION 7</p><h2>Interactive training center</h2><p>Learn, operate, program and agentify additive manufacturing through guided lessons, practical exercises and laboratory evidence.</p><p aria-live="polite" id="training-progress"></p><div class="training-grid"><article class="m2-tile" id="lesson-m1"><p class="eyebrow">M1</p><h3>Teach &amp; Learn</h3><p><strong>Learning objectives:</strong> Identify hardware, explain FFF, prepare the machine safely.</p><p><strong>Prerequisites:</strong> No prior experience. Review lab rules and manufacturer assembly guide.</p><ol><li><label><input data-training="m1-0" type="checkbox"/> <strong>Identify the machine</strong></label><p>Locate the frame, CoreXY motion, Nextruders, heatbed and toolchanger. <a href="#xl-anatomy">Open lesson evidence</a></p></li><li><label><input data-training="m1-1" type="checkbox"/> <strong>Understand material deposition</strong></label><p>Explain how a sliced model becomes successive extruded layers. <a href="#how-it-works">Open lesson evidence</a></p></li><li><label><input data-training="m1-2" type="checkbox"/> <strong>Prepare and assemble</strong></label><p>Follow the manufacturer-guided assembly roadmap; verify connections before power-on. <a href="#assembly-lab">Open lesson evidence</a></p></li><li><label><input data-training="m1-3" type="checkbox"/> <strong>Review safety and readiness</strong></label><p>Identify hot surfaces, moving axes and required lab precautions. <a href="#safety">Open lesson evidence</a></p></li></ol><p><strong>Practical exercise:</strong> Explain the function of three subsystems and identify two hazards.</p><fieldset class="training-quiz" data-answer="1"><legend>Which component deposits molten filament?</legend><label><input name="quiz-m1" type="radio" value="0"/> Heatbed</label><label><input name="quiz-m1" type="radio" value="1"/> Nextruder</label><label><input name="quiz-m1" type="radio" value="2"/> Frame</label><button class="btn btn-gold" data-check="" type="button">Check answer</button><p aria-live="polite" class="quiz-result"></p></fieldset><p><a href="#lesson-m2">Next module</a> · <a href="#prusa-xl">Full technical lesson</a></p></article><article class="m2-tile" id="lesson-m2"><p class="eyebrow">M2</p><h3>Operate</h3><p><strong>Learning objectives:</strong> Select, slice, transfer, print, inspect and shut down safely.</p><p><strong>Prerequisites:</strong> Complete M1; obtain instructor approval, PLA, compatible plate and Bambu Studio.</p><ol><li><label><input data-training="m2-0" type="checkbox"/> <strong>Select and download a model</strong></label><p>Open MakerWorld, choose 3DBenchy, check license and download STL or compatible CAD. <a href="#m2-additional-evidence">Open lesson evidence</a></p></li><li><label><input data-training="m2-1" type="checkbox"/> <strong>Prepare and slice</strong></label><p>Import into Bambu Studio, select X1 Carbon, correct nozzle, plate and PLA; inspect preview. <a href="#m2-additional-evidence">Open lesson evidence</a></p></li><li><label><input data-training="m2-2" type="checkbox"/> <strong>Transfer and start</strong></label><p>Export compatible sliced file to microSD, safely eject, insert and select job. Confirm filament and calibration options. <a href="#m2-additional-evidence">Open lesson evidence</a></p></li><li><label><input data-training="m2-3" type="checkbox"/> <strong>Monitor the print</strong></label><p>Observe preheat, nozzle cleaning, leveling, extrusion calibration and first-layer inspection when enabled. Stop safely if a fault occurs. <a href="#m2-additional-evidence">Open lesson evidence</a></p></li><li><label><input data-training="m2-4" type="checkbox"/> <strong>Inspect and shut down</strong></label><p>Wait for motion to stop and safe cooldown per lab procedure; remove part and debris, dispose of waste, switch off. <a href="#m2-additional-evidence">Open lesson evidence</a></p></li></ol><p><strong>Practical exercise:</strong> Complete a supervised print and record time, visible defects and cleanup.</p><fieldset class="training-quiz" data-answer="0"><legend>What must be checked before exporting a print?</legend><label><input name="quiz-m2" type="radio" value="0"/> Compatible machine, material and plate</label><label><input name="quiz-m2" type="radio" value="1"/> Only the model color</label><label><input name="quiz-m2" type="radio" value="2"/> Only the filename</label><button class="btn btn-gold" data-check="" type="button">Check answer</button><p aria-live="polite" class="quiz-result"></p></fieldset><p><a href="#lesson-m1">Previous module</a> · <a href="#lesson-m3">Next module</a> · <a href="#m2-additional-evidence">Full technical lesson</a></p></article><article class="m2-tile" id="lesson-m3"><p class="eyebrow">M3</p><h3>Program</h3><p><strong>Learning objectives:</strong> Develop, compare and validate manufacturing programs.</p><p><strong>Prerequisites:</strong> Complete M2; use the same model, material and machine for comparison.</p><ol><li><label><input data-training="m3-0" type="checkbox"/> <strong>Create baseline</strong></label><p>Import model; save project V1.0 with 0.20 mm layers and 15% infill. Slice and record estimates. <a href="#m3-program">Open lesson evidence</a></p></li><li><label><input data-training="m3-1" type="checkbox"/> <strong>Read program logic</strong></label><p>Inspect start/end templates and preview. Identify G90, G91, G1, M104, M109 and G28. Do not execute arbitrary commands. <a href="#m3-program">Open lesson evidence</a></p></li><li><label><input data-training="m3-2" type="checkbox"/> <strong>Create optimized version</strong></label><p>Save a separate V2.0; change layer height to 0.24 mm and infill to 10%; retain other settings where possible. <a href="#m3-program">Open lesson evidence</a></p></li><li><label><input data-training="m3-3" type="checkbox"/> <strong>Compare simulation</strong></label><p>Inspect layer count, travel, extrusion, overhangs and estimated time. Export both versions. <a href="#m3-program">Open lesson evidence</a></p></li><li><label><input data-training="m3-4" type="checkbox"/> <strong>Validate physically</strong></label><p>Print both under comparable conditions, measure dimensions, inspect quality and compare time. Record limitations and change log. <a href="#m3-program">Open lesson evidence</a></p></li></ol><p><strong>Practical exercise:</strong> Calculate cycle-time reduction and explain a quality tradeoff.</p><fieldset class="training-quiz" data-answer="1"><legend>Why save V2 separately?</legend><label><input name="quiz-m3" type="radio" value="0"/> To erase baseline</label><label><input name="quiz-m3" type="radio" value="1"/> To preserve a controlled comparison</label><label><input name="quiz-m3" type="radio" value="2"/> To bypass calibration</label><button class="btn btn-gold" data-check="" type="button">Check answer</button><p aria-live="polite" class="quiz-result"></p></fieldset><p><a href="#lesson-m2">Previous module</a> · <a href="#lesson-m4">Next module</a> · <a href="#m3-program">Full technical lesson</a></p></article><article class="m2-tile" id="lesson-m4"><p class="eyebrow">M4</p><h3>Agentify</h3><p><strong>Learning objectives:</strong> Explain telemetry, fault detection and supervised AI decisions.</p><p><strong>Prerequisites:</strong> Complete M2 and M3; understand machine states and safe stop procedures.</p><ol><li><label><input data-training="m4-0" type="checkbox"/> <strong>Define machine states</strong></label><p>Represent idle, preparing, printing, inspection, fault and complete. <a href="#agent-lab">Open lesson evidence</a></p></li><li><label><input data-training="m4-1" type="checkbox"/> <strong>Collect observations</strong></label><p>Identify temperature, progress, camera and alarm signals. Use simulated data unless authorized access is available. <a href="#agent-lab">Open lesson evidence</a></p></li><li><label><input data-training="m4-2" type="checkbox"/> <strong>Evaluate faults</strong></label><p>Distinguish normal preparation from first-layer defects, spaghetti or filament interruption. <a href="#agent-lab">Open lesson evidence</a></p></li><li><label><input data-training="m4-3" type="checkbox"/> <strong>Choose a safe response</strong></label><p>Recommend pause or stop and operator inspection for suspected faults; never bypass interlocks or automatically resume. <a href="#agent-lab">Open lesson evidence</a></p></li><li><label><input data-training="m4-4" type="checkbox"/> <strong>Validate and log</strong></label><p>Test normal, fault and missing-data cases; record inputs, decision and operator confirmation. <a href="#agent-lab">Open lesson evidence</a></p></li></ol><p><strong>Practical exercise:</strong> Run all simulated scenarios and explain why human approval is required.</p><fieldset class="training-quiz" data-answer="2"><legend>What should an agent do with missing telemetry?</legend><label><input name="quiz-m4" type="radio" value="0"/> Assume normal</label><label><input name="quiz-m4" type="radio" value="1"/> Automatically resume</label><label><input name="quiz-m4" type="radio" value="2"/> Flag uncertainty and request operator review</label><button class="btn btn-gold" data-check="" type="button">Check answer</button><p aria-live="polite" class="quiz-result"></p></fieldset><p><a href="#lesson-m3">Previous module</a> · <a href="#agent-lab">Full technical lesson</a></p></article></div></div></section>
+<section class="section section-dark" id="about">
+<div class="container two-col">
+<div class="section-heading reveal">
+<p class="eyebrow">About Me</p>
+<h2>Engineering with purpose.</h2>
+</div>
+<div class="about-copy reveal">
+<p>
+            I am a rising senior studying Industrial &amp; Systems Engineering. My interests
             include manufacturing, process improvement, digital automation, layout
             optimization, data-driven decision making, and the use of technology to make
             systems safer, faster, and more efficient.
           </p>
-          <p>
+<p>
             Through engineering coursework and hands-on industry experience, I have
             worked with time studies, facility layouts, material flow, automation
             concepts, AutoCAD, MATLAB, and continuous-improvement thinking.
           </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="section">
-      <div class="container">
-        <div class="section-heading centered reveal">
-          <p class="eyebrow">Core Skills</p>
-          <h2>Tools I use to improve systems.</h2>
-          <p>
+</div>
+</div>
+</section>
+<section class="section" id="skills">
+<div class="container">
+<div class="section-heading centered reveal">
+<p class="eyebrow">Core Skills</p>
+<h2>Tools I use to improve systems.</h2>
+<p>
             A practical mix of analytical, technical, and problem-solving skills for
             industrial engineering environments.
           </p>
-        </div>
-
-        <div class="card-grid">
-          <article class="skill-card reveal">
-            <span class="card-number">01</span>
-            <h3>Process Improvement</h3>
-            <p>Time studies, waste identification, workflow analysis, and continuous improvement.</p>
-          </article>
-
-          <article class="skill-card reveal">
-            <span class="card-number">02</span>
-            <h3>Layout Optimization</h3>
-            <p>Facility layout review, material-flow improvements, spaghetti diagrams, and floor planning.</p>
-          </article>
-
-          <article class="skill-card reveal">
-            <span class="card-number">03</span>
-            <h3>Data & MATLAB</h3>
-            <p>Data analysis, regression, programming fundamentals, plotting, and engineering calculations.</p>
-          </article>
-
-          <article class="skill-card reveal">
-            <span class="card-number">04</span>
-            <h3>Automation Concepts</h3>
-            <p>AGV/AMR research, digital automation, workflow automation, and technology evaluation.</p>
-          </article>
-
-          <article class="skill-card reveal">
-            <span class="card-number">05</span>
-            <h3>AutoCAD</h3>
-            <p>Updating layouts, communicating current-state and future-state designs, and visual planning.</p>
-          </article>
-
-          <article class="skill-card reveal">
-            <span class="card-number">06</span>
-            <h3>Technical Communication</h3>
-            <p>Presentations, engineering summaries, supplier questions, documentation, and visual storytelling.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section section-dark">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Selected Work</p>
-          <h2>Projects & experience.</h2>
-        </div>
-
-        <div class="project-list">
-          <article class="project reveal">
-            <div class="project-meta">
-              <span>Manufacturing</span>
-              <span>Layout Improvement</span>
-            </div>
-            <h3>Facility Layout & Material Flow Optimization</h3>
-            <p>
+</div>
+<div class="card-grid">
+<article class="skill-card reveal">
+<span class="card-number">01</span>
+<h3>Process Improvement</h3>
+<p>Time studies, waste identification, workflow analysis, and continuous improvement.</p>
+</article>
+<article class="skill-card reveal">
+<span class="card-number">02</span>
+<h3>Layout Optimization</h3>
+<p>Facility layout review, material-flow improvements, spaghetti diagrams, and floor planning.</p>
+</article>
+<article class="skill-card reveal">
+<span class="card-number">03</span>
+<h3>Data &amp; MATLAB</h3>
+<p>Data analysis, regression, programming fundamentals, plotting, and engineering calculations.</p>
+</article>
+<article class="skill-card reveal">
+<span class="card-number">04</span>
+<h3>Automation Concepts</h3>
+<p>AGV/AMR research, digital automation, workflow automation, and technology evaluation.</p>
+</article>
+<article class="skill-card reveal">
+<span class="card-number">05</span>
+<h3>AutoCAD</h3>
+<p>Updating layouts, communicating current-state and future-state designs, and visual planning.</p>
+</article>
+<article class="skill-card reveal">
+<span class="card-number">06</span>
+<h3>Technical Communication</h3>
+<p>Presentations, engineering summaries, supplier questions, documentation, and visual storytelling.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="section section-dark" id="projects">
+<div class="container">
+<div class="section-heading reveal">
+<p class="eyebrow">Selected Work</p>
+<h2>Projects &amp; experience.</h2>
+</div>
+<div class="project-list">
+<article class="project reveal">
+<div class="project-meta">
+<span>Manufacturing</span>
+<span>Layout Improvement</span>
+</div>
+<h3>Facility Layout &amp; Material Flow Optimization</h3>
+<p>
               Reviewed current-state production layouts, updated AutoCAD drawings,
               evaluated material movement, and developed improved layouts intended to
               reduce unnecessary travel and support more efficient operations.
             </p>
-            <ul>
-              <li>Current-state vs. future-state layout comparison</li>
-              <li>Material-flow and rack-position analysis</li>
-              <li>Process visualization for stakeholder review</li>
-            </ul>
-          </article>
-
-          <article class="project reveal">
-            <div class="project-meta">
-              <span>Automation</span>
-              <span>AGV / AMR</span>
-            </div>
-            <h3>Automated Material Movement Research</h3>
-            <p>
+<ul>
+<li>Current-state vs. future-state layout comparison</li>
+<li>Material-flow and rack-position analysis</li>
+<li>Process visualization for stakeholder review</li>
+</ul>
+</article>
+<article class="project reveal">
+<div class="project-meta">
+<span>Automation</span>
+<span>AGV / AMR</span>
+</div>
+<h3>Automated Material Movement Research</h3>
+<p>
               Explored the use of automated guided vehicles and autonomous mobile robots
               for material transport in an assembly environment.
             </p>
-            <ul>
-              <li>Supplier and technology research</li>
-              <li>Rack and load-movement considerations</li>
-              <li>Automation opportunities and implementation questions</li>
-            </ul>
-          </article>
-
-          <article class="project reveal">
-            <div class="project-meta">
-              <span>Industrial Engineering</span>
-              <span>Time Study</span>
-            </div>
-            <h3>Time Study & Process Analysis</h3>
-            <p>
+<ul>
+<li>Supplier and technology research</li>
+<li>Rack and load-movement considerations</li>
+<li>Automation opportunities and implementation questions</li>
+</ul>
+</article>
+<article class="project reveal">
+<div class="project-meta">
+<span>Industrial Engineering</span>
+<span>Time Study</span>
+</div>
+<h3>Time Study &amp; Process Analysis</h3>
+<p>
               Collected and organized task-time observations to understand process
               performance, compare cycle times, and identify improvement opportunities.
             </p>
-            <ul>
-              <li>Observation sheets and timing data</li>
-              <li>Cycle-time calculations</li>
-              <li>Takt-time and capacity awareness</li>
-            </ul>
-          </article>
-
-          <article class="project reveal">
-            <div class="project-meta">
-              <span>Programming</span>
-              <span>Data Analysis</span>
-            </div>
-            <h3>MATLAB Engineering Analysis</h3>
-            <p>
+<ul>
+<li>Observation sheets and timing data</li>
+<li>Cycle-time calculations</li>
+<li>Takt-time and capacity awareness</li>
+</ul>
+</article>
+<article class="project reveal">
+<div class="project-meta">
+<span>Programming</span>
+<span>Data Analysis</span>
+</div>
+<h3>MATLAB Engineering Analysis</h3>
+<p>
               Used MATLAB for engineering calculations, regression, symbolic math,
               root-finding, data visualization, and custom functions.
             </p>
-            <ul>
-              <li>Regression and curve fitting</li>
-              <li>Functions, loops, and matrix operations</li>
-              <li>Engineering plots and numerical solutions</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="automation" class="section">
-      <div class="container">
-        <div class="section-heading centered reveal">
-          <p class="eyebrow">Digital Automation</p>
-          <h2>From prompt to code to deployment.</h2>
-          <p>
+<ul>
+<li>Regression and curve fitting</li>
+<li>Functions, loops, and matrix operations</li>
+<li>Engineering plots and numerical solutions</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+<section class="section" id="automation">
+<div class="container">
+<div class="section-heading centered reveal">
+<p class="eyebrow">Digital Automation</p>
+<h2>From prompt to code to deployment.</h2>
+<p>
             This website was developed with generative AI assistance and deployed as a
             live web project. The workflow demonstrates how modern digital tools can
             accelerate development while still requiring human direction, review, and testing.
           </p>
-        </div>
-
-        <div class="workflow reveal" aria-label="Prompt to code to publish workflow">
-          <div class="workflow-step">
-            <span>1</span>
-            <h3>Prompt</h3>
-            <p>Define the goal, visual style, content, and functionality.</p>
-          </div>
-          <div class="workflow-line"></div>
-          <div class="workflow-step">
-            <span>2</span>
-            <h3>Code</h3>
-            <p>Generate and refine responsive HTML, CSS, and JavaScript.</p>
-          </div>
-          <div class="workflow-line"></div>
-          <div class="workflow-step">
-            <span>3</span>
-            <h3>Publish</h3>
-            <p>Test the site and deploy the project files to Netlify.</p>
-          </div>
-        </div>
-
-        <div class="calculator-wrap reveal">
-          <div>
-            <p class="eyebrow">Interactive Feature</p>
-            <h2>Process Improvement Calculator</h2>
-            <p>
+</div>
+<div aria-label="Prompt to code to publish workflow" class="workflow reveal">
+<div class="workflow-step">
+<span>1</span>
+<h3>Prompt</h3>
+<p>Define the goal, visual style, content, and functionality.</p>
+</div>
+<div class="workflow-line"></div>
+<div class="workflow-step">
+<span>2</span>
+<h3>Code</h3>
+<p>Generate and refine responsive HTML, CSS, and JavaScript.</p>
+</div>
+<div class="workflow-line"></div>
+<div class="workflow-step">
+<span>3</span>
+<h3>Publish</h3>
+<p>Test the site and deploy the project files to Netlify.</p>
+</div>
+</div>
+<div class="calculator-wrap reveal">
+<div>
+<p class="eyebrow">Interactive Feature</p>
+<h2>Process Improvement Calculator</h2>
+<p>
               Enter a current cycle time and an improved cycle time to calculate
               the percent reduction in cycle time.
             </p>
-          </div>
-
-          <form id="improvement-form" class="calculator" novalidate>
-            <label>
+</div>
+<form class="calculator" id="improvement-form" novalidate="">
+<label>
               Current cycle time (seconds)
-              <input id="current-time" type="number" min="0.01" step="0.01" placeholder="Example: 60" required />
-            </label>
-
-            <label>
+              <input id="current-time" min="0.01" placeholder="Example: 60" required="" step="0.01" type="number"/>
+</label>
+<label>
               Improved cycle time (seconds)
-              <input id="improved-time" type="number" min="0.01" step="0.01" placeholder="Example: 48" required />
-            </label>
-
-            <button class="btn btn-gold" type="submit">Calculate Improvement</button>
-
-            <div id="calc-result" class="calc-result" role="status" aria-live="polite">
+              <input id="improved-time" min="0.01" placeholder="Example: 48" required="" step="0.01" type="number"/>
+</label>
+<button class="btn btn-gold" type="submit">Calculate Improvement</button>
+<div aria-live="polite" class="calc-result" id="calc-result" role="status">
               Enter two cycle times to see the improvement.
             </div>
-          </form>
-        </div>
-      </div>
-    </section>
-
-
-    
-<section id="immersive-floor" class="section immersive-section"><div class="container">
- <div class="section-heading"><p class="eyebrow" data-i18n="floorEyebrow">IMMERSIVE LEARNING · PHASE 1</p><h2 data-i18n="floorTitle">The automated production floor</h2><p data-i18n="floorIntro">Explore the entire IntelliMake cell in an isometric educational digital twin. Select a station to inspect it; select S7 to zoom into the five-toolhead Prusa XL. Equipment positions and movement are schematic, not a validated machine layout or robot program.</p></div>
- <figure class="concept-hero"><img src="intellimake-concept-production-cell.png" alt="IntelliMake conceptual production cell with robotic arms, conveyors, laser, five-head Prusa XL and packing"><figcaption>Proposed automated work cell — AI-generated conceptual visualization based on supplied lab photographs and course diagram. Metal cards are laser engraved at S5; S7 produces polymer parts as a future extension. Explore the interactive floor below.</figcaption></figure><div class="floor-actions"><button id="floor-tour" type="button" data-i18n="runTour">▶ Run production tour</button><button id="floor-pause" type="button" data-i18n="pauseTour">Ⅱ Pause</button><button id="floor-reset" type="button" data-i18n="resetView">↺ Reset view</button><select id="floor-route" aria-label="Production route"><option value="metal">Metal business card · initial laser route</option><option value="poly">3D printed polymer part · future route</option></select><span id="floor-status" role="status">Select a station or start the tour.</span></div>
- <div class="floor-viewport"><svg id="floor-3d" viewBox="0 0 1100 650" role="img" aria-label="Isometric illustration of the complete IntelliMake automated manufacturing cell with moving parts"><defs><linearGradient id="tableTop" x1="0" x2="1" y2="1"><stop stop-color="#b9c5ce"/><stop offset="1" stop-color="#6d879c"/></linearGradient><linearGradient id="beltGrad"><stop stop-color="#43556b"/><stop offset="1" stop-color="#192333"/></linearGradient></defs><rect width="1100" height="650" fill="#0d1725"/><g id="floor-camera"><path d="M80 295L540 70L1040 298L570 565Z" fill="#243244" stroke="#e0a53c" stroke-width="2"/><path d="M100 315L550 90M155 345L605 115M210 372L660 140M265 400L715 166M320 428L770 190M375 455L825 215M430 482L880 241M485 510L935 266" stroke="#728293" opacity=".16" stroke-width="2"/><g id="floor-equipment"></g><g id="floor-part" transform="translate(205 305)"><ellipse rx="20" ry="9" cy="10" fill="#000" opacity=".4"/><path d="M-18 -8L4 -17L26 -6L3 3Z" fill="#f2b949" stroke="#fff0b6" stroke-width="2"/></g></g><g id="floor-overlay"><rect x="24" y="24" width="310" height="58" rx="12" fill="#111b2c" stroke="#a57830"/><text x="40" y="46" fill="#f4c15a" font-size="12">INTELLIMAKE / VIRTUAL CELL</text><text id="floor-scene-label" x="40" y="67" fill="white" font-size="16" font-weight="700">Full production cell</text></g></svg></div>
- <div class="floor-info"><div><strong id="floor-selected">S7 · Original Prusa XL</strong><p id="floor-explanation">Future additive manufacturing station: five independent Nextruders and a toolchanger for multi-material polymer printing.</p></div><a href="#xl-anatomy">Inspect printer anatomy ↗</a></div>
- </div></section>
-<section id="xl-anatomy" class="section anatomy-section"><div class="container"><div class="section-heading"><p class="eyebrow" data-i18n="anatomyEyebrow">STATION 7 · HARDWARE LAB</p><h2 data-i18n="anatomyTitle">Inside the five-toolhead Prusa XL</h2><p data-i18n="anatomyIntro">Tap or hover over labeled hardware to explore its function. This illustration is conceptual; use the actual printer and manufacturer manual to confirm component locations.</p></div>
-<div class="anatomy-grid"><div class="anatomy-picture"><img src="IMG_4099.jpg" alt="Photograph of the actual IntelliMake five-head Original Prusa XL printer"/><button class="hotspot" style="left:51%;top:17%" data-part="tool">1</button><button class="hotspot" style="left:28%;top:36%" data-part="xy">2</button><button class="hotspot" style="left:53%;top:75%" data-part="bed">3</button><button class="hotspot" style="left:72%;top:26%" data-part="sensor">4</button><button class="hotspot" style="left:50%;top:92%" data-part="lcd">5</button></div><div class="anatomy-detail"><p class="eyebrow">SELECT COMPONENT 1–5</p><h3 id="part-title">Five independent Nextruders</h3><p id="part-text">Each toolhead can carry its own filament and nozzle. The ToolChanger docks and selects tools during a multi-material job. Changes still take time, but reduce the need to purge material through a shared nozzle.</p><div class="anatomy-pills"><button data-part="tool">Toolheads</button><button data-part="xy">CoreXY</button><button data-part="bed">Heatbed</button><button data-part="sensor">Sensors</button><button data-part="lcd">LCD</button></div><p class="source-note">Verified general hardware concepts: <a href="https://help.prusa3d.com/product/xl" target="_blank" rel="noopener">Prusa XL support</a>. Actual configuration shown: lab photograph.</p></div></div>
-<div class="lesson-cards"><article><h3>Multi-tool vs single nozzle</h3><p>Each independent Nextruder can remain loaded with a different compatible filament. Automatic tool switching reduces color/material purging compared with some single-nozzle approaches; it does <strong>not</strong> eliminate tool-change time or guarantee flawless prints.</p></article><article><h3>Calibration & first run</h3><p>Check installed tools and firmware, follow the manufacturer setup wizard, verify loadcell and filament sensing, and run required tool-offset/calibration procedures for the actual XL revision. Only authorized users should operate lab equipment.</p></article><article><h3>Loading & maintenance</h3><p>Match the filament, nozzle, print sheet, and PrusaSlicer profile; inspect docks and toolhead connections; perform the manufacturer-prescribed cleaning and lubrication intervals. Confirm each action against the official five-tool manual.</p></article></div>
-</div></section>
-<section id="product-gallery" class="section gallery-section"><div class="container"><div class="section-heading"><p class="eyebrow" data-i18n="galleryEyebrow">PRODUCT SHOWCASE</p><h2 data-i18n="galleryTitle">What the cell can create</h2><p data-i18n="galleryIntro">Explore illustrative applications and official video resources. These are examples of manufacturing possibilities, not claims that the school's equipment has produced each item.</p></div><div class="gallery-grid"><article><div class="gallery-art pyramid"><span>◈</span></div><h3>Geometric pyramids</h3><p>Layered geometry and sharp angles reveal slicing and first-layer quality.</p><a href="https://www.youtube.com/@Prusa3D" target="_blank" rel="noopener">Explore official Prusa videos ↗</a></article><article><div class="gallery-art sculpture"><span>♜</span></div><h3>Detailed sculptures</h3><p>Fine surface detail, support strategies and controlled nozzle movement.</p><a href="https://help.prusa3d.com/product/xl" target="_blank" rel="noopener">Explore print guidance ↗</a></article><article><div class="gallery-art engineering"><span>⚙</span></div><h3>Multi-material components</h3><p>Separate tools can combine approved rigid, flexible or support materials.</p><a href="https://help.prusa3d.com/product/xl/assembly-manuals_272" target="_blank" rel="noopener">See XL configurations ↗</a></article></div><div class="signature-product"><div><p class="eyebrow">SIGNATURE INTELLIMAKE PRODUCT</p><h3>Personalized metal business card</h3><p><strong>Current production:</strong> a metal card blank travels from receiving through robotic handling and the laser-engraving station before inspection and packing. <strong>S7 does not print metal cards.</strong> In the future extension, S7 may print a polymer card holder, fixture, or compatible customized polymer part for downstream processing.</p><a href="#immersive-floor">Watch both routes in the cell ↗</a></div><div class="signature-card"><span>INTELLIMAKE</span><strong>GELISA PACE</strong><small>INDUSTRIAL & SYSTEMS ENGINEERING</small></div></div></div></section>
-<section id="learning-arcade" class="section arcade-section"><div class="container"><div class="section-heading"><p class="eyebrow" data-i18n="arcadeEyebrow">LEARNING ARCADE</p><h2 data-i18n="arcadeTitle">Train. Test. Earn your badges.</h2><p data-i18n="arcadeIntro">Short checkpoints reinforce factory flow, Prusa hardware, and safe operation. Progress is tracked during this visit only.</p></div><div class="arcade-stats"><div><strong id="quiz-score">0</strong><span>Points</span></div><div><strong id="quiz-streak">0</strong><span>Streak</span></div><div><strong id="quiz-progress">0 / 6</strong><span>Questions</span></div></div><div class="quiz-panel"><div class="quiz-header"><span id="quiz-module">MODULE 1 · FACTORY FLOW</span><span id="quiz-counter">QUESTION 1 OF 6</span></div><h3 id="quiz-question">Which station engraves a metal business card?</h3><div id="quiz-answers" class="quiz-answers"></div><p id="quiz-feedback" role="status" aria-live="polite"></p><div class="quiz-footer"><div id="quiz-badges" class="quiz-badges"></div><button id="quiz-next" type="button" disabled>Next question →</button><button id="quiz-restart" type="button">Restart quiz</button></div></div><p class="source-note">This educational quiz does not certify safe machine operation. Instructor authorization and official procedures are still required.</p></div></section>
-
-<section id="prusa-xl" class="section prusa-hero">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Machine Agentification Learning Center</p>
-          <h2>Original Prusa XL 3D Printer</h2>
-          <p>A living technical learning resource for understanding the Original Prusa XL, its role in the IntelliMake Phase 1 Factory, its major subsystems, operating workflow, safety considerations, controls, and future automation opportunities.</p>
-          <div class="prusa-badges"><span>CoreXY</span><span>360 × 360 × 360 mm build volume</span><span>1–5 toolheads</span><span>FFF/FDM additive manufacturing</span></div>
-        </div>
-        <div class="learning-grid reveal">
-          <article class="learning-card"><h3>Machine Overview</h3><p>The Original Prusa XL is a large-format fused-filament 3D printer built around a CoreXY motion system. It uses the Nextruder direct-drive extruder, a 16-segment heatbed, removable magnetic print sheets, automatic mesh bed leveling, and can be configured with one, two, or five toolheads.</p></article>
-          <article class="learning-card"><h3>Why It Matters</h3><p>For IntelliMake, additive manufacturing can turn a digital customer design into a physical customized component. In a connected production system, that part can then move to downstream handling, laser processing, inspection, shipping, and packing.</p></article>
-        </div>
-      </div>
-    </section>
-
-
-<section id="assembly-lab" class="section assembly-section">
- <div class="container">
-  <div class="section-heading"><p class="eyebrow">Hands-on learning · manufacturer-guided</p><h2>Assembly &amp; first-run procedure lab</h2><p>Follow the actual sequence on this page. Choose the printer's delivered configuration before starting. This walkthrough describes an <strong>assembled XL that requires final setup</strong>, not a semi-assembled kit or an upgrade conversion. For those versions, use the matching manufacturer manual. Never operate without lab authorization and supervision.</p></div>
-  <div class="assembly-toolbar"><label for="assembly-config">Printer configuration</label><select id="assembly-config"><option value="single">Single Tool — assembled</option><option value="dual">Dual Head — assembled</option><option value="five" selected>Five Head — assembled</option></select><span id="assembly-count" aria-live="polite">Step 1 of 15</span><button type="button" id="assembly-reset">Restart guide</button></div>
-  <div class="assembly-layout"><div class="assembly-main"><div class="assembly-topline"><span class="assembly-number" id="assembly-number">01</span><span id="assembly-phase">Unboxing</span></div><h3 id="assembly-title">Prepare the work area</h3><p id="assembly-description"></p><div class="assembly-warning" id="assembly-warning"></div><div class="assembly-check"><label><input type="checkbox" id="assembly-check"> I reviewed this step and the linked official instruction.</label></div><div class="assembly-actions"><button type="button" id="assembly-prev">← Previous</button><button type="button" id="assembly-next">Next step →</button></div><a id="assembly-source" href="https://help.prusa3d.com/product/xl/assembly-manuals_272" target="_blank" rel="noopener noreferrer">View matching official Prusa instruction ↗</a></div><aside class="assembly-sidebar"><h3>Full assembly roadmap</h3><ol id="assembly-roadmap"></ol><p class="source-note">A learning checklist, not a certification or replacement for the current manufacturer manual. Exact screw counts, connector locations, and cable routing depend on model revision.</p></aside></div>
-  <div class="assembly-photos"><figure><img src="IMG_4099.jpg" alt="Actual IntelliMake five-toolhead Prusa XL printer"><figcaption>Actual lab Prusa XL — compare installed tools, display, frame and print sheet to the guide.</figcaption></figure><figure><img src="intellimake-concept-production-cell.png" alt="Conceptual IntelliMake production cell"><figcaption>Proposed factory cell — AI-generated concept visualization, not a photograph of completed equipment.</figcaption></figure></div>
- </div>
+</form>
+</div>
+</div>
 </section>
-    <section id="factory-role" class="section section-dark">
-      <div class="container">
-        <div class="section-heading reveal"><p class="eyebrow">02 • Factory Integration</p><h2>Role in the IntelliMake Phase 1 Factory</h2><p>The course factory architecture identifies the Prusa 3D Printer as station S7 and shows it as part of a future personalized-product extension. The diagram below is course-provided system context; machine-specific facts elsewhere on this page are verified against Prusa documentation.</p></div>
-        <figure class="factory-figure reveal">
-          <svg class="factory-svg" viewBox="0 0 960 280" role="img" aria-label="IntelliMake Phase 1 factory stations around the Prusa XL">
-            <rect width="960" height="280" rx="16" fill="#f7f4ea"/>
-            <text x="32" y="36" fill="#7a5c12" font-size="14" font-family="DM Sans, sans-serif" font-weight="700">INTELLIMAKE PHASE 1 · AUTONOMOUS PRODUCTION CONTEXT</text>
-            <g font-family="DM Sans, sans-serif" font-size="13" text-anchor="middle">
-              <rect x="30" y="70" width="140" height="64" rx="10" fill="#111" /><text x="100" y="108" fill="#f0d77b">Order / CAD</text>
-              <rect x="210" y="70" width="160" height="64" rx="10" fill="#d4af37" /><text x="290" y="108" fill="#111" font-weight="700">S7 Prusa XL</text>
-              <rect x="410" y="70" width="150" height="64" rx="10" fill="#111" /><text x="485" y="108" fill="#f0d77b">S6 Robot</text>
-              <rect x="600" y="70" width="150" height="64" rx="10" fill="#111" /><text x="675" y="108" fill="#f0d77b">S4/S5 Laser</text>
-              <rect x="790" y="70" width="140" height="64" rx="10" fill="#111" /><text x="860" y="108" fill="#f0d77b">S8 Ship</text>
-              <path d="M170 102 H210 M370 102 H410 M560 102 H600 M750 102 H790" stroke="#9f7d18" stroke-width="3"/>
-              <text x="480" y="190" fill="#333" font-size="14">Future polymer product: S7 → S6 → compatible marking → inspect → pack</text>
-              <text x="480" y="220" fill="#666" font-size="12">Course factory architecture. Machine facts on this page are verified against Prusa XL documentation.</text>
-            </g>
-          </svg>
-          <figcaption>Source context: IntelliMake Phase 1 Factory — Autonomous Production Demonstrator. Diagram rebuilt here so the site stays complete without a missing image file.</figcaption>
-        </figure>
-        <div class="factory-flow reveal" aria-label="Future 3D printed product flow"><div class="flow-node">Customer Order</div><div class="flow-node">Custom 3D Design</div><div class="flow-node primary">S7 • Prusa XL Printing</div><div class="flow-node">S6 • Robot Handling</div><div class="flow-node">S4/S5 • Laser Processing</div><div class="flow-node">Inspection</div><div class="flow-node">S8 • Shipping</div><div class="flow-node">Packing</div></div>
-      </div>
-    </section>
-
-
-<section id="factory-explorer" class="section factory-explorer"><div class="container"><div class="section-heading"><p class="eyebrow">IntelliMake digital twin · course architecture</p><h2>Explore the real Phase 1 factory</h2><p>Click a station to learn its purpose and see the relevant lab photo. Select a workflow to animate its proposed progression. The original diagram below is the authoritative course architecture; this explorer is an educational model.</p></div>
-<div class="factory-switch"><button id="flow-metal" class="active" type="button">Current concept: metal card laser engraving</button><button id="flow-polymer" type="button">Future extension: 3D-printed product</button><button id="flow-play" type="button">▶ Play route</button><button id="flow-stop" type="button">■ Reset</button></div>
-<div class="station-grid" id="station-grid"></div><div class="factory-detail"><img id="station-photo" src="IMG_4101.jpg" alt="IntelliMake factory equipment"><div><p class="eyebrow" id="station-type">Factory station</p><h3 id="station-title">Select a station</h3><p id="station-detail">Choose a station above to view its role and equipment photo.</p><p id="route-caption" class="route-caption" aria-live="polite">Select a workflow and press Play route.</p></div></div>
-<figure class="course-diagram"><img src="intellimake-phase1-factory.png" alt="IntelliMake Phase 1 Factory Autonomous Production Demonstrator course diagram showing S1 through S11, cameras and current and future workflows"><figcaption>Source: IntelliMake Phase 1 Factory: Autonomous Production Demonstrator (course-provided diagram). S7 is a future production extension.</figcaption></figure>
-<div class="assembly-photos"><figure class="concept-wide"><img src="intellimake-concept-production-cell.png" alt="Proposed fully integrated IntelliMake production cell"><figcaption>AI-generated concept visualization, not an as-built or validated installation. S7 is a future polymer-printing extension.</figcaption></figure></div>
+<section class="section immersive-section" id="immersive-floor"><div class="container">
+<div class="section-heading"><p class="eyebrow" data-i18n="floorEyebrow">IMMERSIVE LEARNING · PHASE 1</p><h2 data-i18n="floorTitle">The automated production floor</h2><p data-i18n="floorIntro">Explore the entire IntelliMake cell in an isometric educational digital twin. Select a station to inspect it; select S7 to zoom into the five-toolhead Prusa XL. Equipment positions and movement are schematic, not a validated machine layout or robot program.</p></div>
+<figure class="concept-hero"><img alt="IntelliMake conceptual production cell with robotic arms, conveyors, laser, five-head Prusa XL and packing" src="intellimake-concept-production-cell.png"/><figcaption>Proposed automated work cell — AI-generated conceptual visualization based on supplied lab photographs and course diagram. Metal cards are laser engraved at S5; S7 produces polymer parts as a future extension. Explore the interactive floor below.</figcaption></figure><div class="floor-actions"><button data-i18n="runTour" id="floor-tour" type="button">▶ Run production tour</button><button data-i18n="pauseTour" id="floor-pause" type="button">Ⅱ Pause</button><button data-i18n="resetView" id="floor-reset" type="button">↺ Reset view</button><select aria-label="Production route" id="floor-route"><option value="metal">Metal business card · initial laser route</option><option value="poly">3D printed polymer part · future route</option></select><span id="floor-status" role="status">Select a station or start the tour.</span></div>
+<div class="floor-viewport"><svg aria-label="Isometric illustration of the complete IntelliMake automated manufacturing cell with moving parts" id="floor-3d" role="img" viewbox="0 0 1100 650"><defs><lineargradient id="tableTop" x1="0" x2="1" y2="1"><stop stop-color="#b9c5ce"></stop><stop offset="1" stop-color="#6d879c"></stop></lineargradient><lineargradient id="beltGrad"><stop stop-color="#43556b"></stop><stop offset="1" stop-color="#192333"></stop></lineargradient></defs><rect fill="#0d1725" height="650" width="1100"></rect><g id="floor-camera"><path d="M80 295L540 70L1040 298L570 565Z" fill="#243244" stroke="#e0a53c" stroke-width="2"></path><path d="M100 315L550 90M155 345L605 115M210 372L660 140M265 400L715 166M320 428L770 190M375 455L825 215M430 482L880 241M485 510L935 266" opacity=".16" stroke="#728293" stroke-width="2"></path><g id="floor-equipment"></g><g id="floor-part" transform="translate(205 305)"><ellipse cy="10" fill="#000" opacity=".4" rx="20" ry="9"></ellipse><path d="M-18 -8L4 -17L26 -6L3 3Z" fill="#f2b949" stroke="#fff0b6" stroke-width="2"></path></g></g><g id="floor-overlay"><rect fill="#111b2c" height="58" rx="12" stroke="#a57830" width="310" x="24" y="24"></rect><text fill="#f4c15a" font-size="12" x="40" y="46">INTELLIMAKE / VIRTUAL CELL</text><text fill="white" font-size="16" font-weight="700" id="floor-scene-label" x="40" y="67">Full production cell</text></g></svg></div>
+<div class="floor-info"><div><strong id="floor-selected">S7 · Original Prusa XL</strong><p id="floor-explanation">Future additive manufacturing station: five independent Nextruders and a toolchanger for multi-material polymer printing.</p></div><a href="#xl-anatomy">Inspect printer anatomy ↗</a></div>
 </div></section>
-    <section id="card-studio" class="section">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Product Studio · Live Simulation</p>
-          <h2>Design a personalized metal-look business card.</h2>
-          <p>
+<section class="section anatomy-section" id="xl-anatomy"><div class="container"><div class="section-heading"><p class="eyebrow" data-i18n="anatomyEyebrow">STATION 7 · HARDWARE LAB</p><h2 data-i18n="anatomyTitle">Inside the five-toolhead Prusa XL</h2><p data-i18n="anatomyIntro">Tap or hover over labeled hardware to explore its function. This illustration is conceptual; use the actual printer and manufacturer manual to confirm component locations.</p></div>
+<div class="anatomy-grid"><div class="anatomy-picture"><img alt="Photograph of the actual IntelliMake five-head Original Prusa XL printer" src="IMG_4099.jpg"/><button class="hotspot" data-part="tool" style="left:51%;top:17%">1</button><button class="hotspot" data-part="xy" style="left:28%;top:36%">2</button><button class="hotspot" data-part="bed" style="left:53%;top:75%">3</button><button class="hotspot" data-part="sensor" style="left:72%;top:26%">4</button><button class="hotspot" data-part="lcd" style="left:50%;top:92%">5</button></div><div class="anatomy-detail"><p class="eyebrow">SELECT COMPONENT 1–5</p><h3 id="part-title">Five independent Nextruders</h3><p id="part-text">Each toolhead can carry its own filament and nozzle. The ToolChanger docks and selects tools during a multi-material job. Changes still take time, but reduce the need to purge material through a shared nozzle.</p><div class="anatomy-pills"><button data-part="tool">Toolheads</button><button data-part="xy">CoreXY</button><button data-part="bed">Heatbed</button><button data-part="sensor">Sensors</button><button data-part="lcd">LCD</button></div><p class="source-note">Verified general hardware concepts: <a href="https://help.prusa3d.com/product/xl" rel="noopener" target="_blank">Prusa XL support</a>. Actual configuration shown: lab photograph.</p></div></div>
+<div class="lesson-cards"><article><h3>Multi-tool vs single nozzle</h3><p>Each independent Nextruder can remain loaded with a different compatible filament. Automatic tool switching reduces color/material purging compared with some single-nozzle approaches; it does <strong>not</strong> eliminate tool-change time or guarantee flawless prints.</p></article><article><h3>Calibration &amp; first run</h3><p>Check installed tools and firmware, follow the manufacturer setup wizard, verify loadcell and filament sensing, and run required tool-offset/calibration procedures for the actual XL revision. Only authorized users should operate lab equipment.</p></article><article><h3>Loading &amp; maintenance</h3><p>Match the filament, nozzle, print sheet, and PrusaSlicer profile; inspect docks and toolhead connections; perform the manufacturer-prescribed cleaning and lubrication intervals. Confirm each action against the official five-tool manual.</p></article></div>
+</div></section>
+<section class="section gallery-section" id="product-gallery"><div class="container"><div class="section-heading"><p class="eyebrow" data-i18n="galleryEyebrow">PRODUCT SHOWCASE</p><h2 data-i18n="galleryTitle">What the cell can create</h2><p data-i18n="galleryIntro">Explore illustrative applications and official video resources. These are examples of manufacturing possibilities, not claims that the school's equipment has produced each item.</p></div><div class="gallery-grid"><article><div class="gallery-art pyramid"><span>◈</span></div><h3>Geometric pyramids</h3><p>Layered geometry and sharp angles reveal slicing and first-layer quality.</p><a href="https://www.youtube.com/@Prusa3D" rel="noopener" target="_blank">Explore official Prusa videos ↗</a></article><article><div class="gallery-art sculpture"><span>♜</span></div><h3>Detailed sculptures</h3><p>Fine surface detail, support strategies and controlled nozzle movement.</p><a href="https://help.prusa3d.com/product/xl" rel="noopener" target="_blank">Explore print guidance ↗</a></article><article><div class="gallery-art engineering"><span>⚙</span></div><h3>Multi-material components</h3><p>Separate tools can combine approved rigid, flexible or support materials.</p><a href="https://help.prusa3d.com/product/xl/assembly-manuals_272" rel="noopener" target="_blank">See XL configurations ↗</a></article></div><div class="signature-product"><div><p class="eyebrow">SIGNATURE INTELLIMAKE PRODUCT</p><h3>Personalized metal business card</h3><p><strong>Current production:</strong> a metal card blank travels from receiving through robotic handling and the laser-engraving station before inspection and packing. <strong>S7 does not print metal cards.</strong> In the future extension, S7 may print a polymer card holder, fixture, or compatible customized polymer part for downstream processing.</p><a href="#immersive-floor">Watch both routes in the cell ↗</a></div><div class="signature-card"><span>INTELLIMAKE</span><strong>GELISA PACE</strong><small>INDUSTRIAL &amp; SYSTEMS ENGINEERING</small></div></div></div></section>
+<section class="section arcade-section" id="learning-arcade"><div class="container"><div class="section-heading"><p class="eyebrow" data-i18n="arcadeEyebrow">LEARNING ARCADE</p><h2 data-i18n="arcadeTitle">Train. Test. Earn your badges.</h2><p data-i18n="arcadeIntro">Short checkpoints reinforce factory flow, Prusa hardware, and safe operation. Progress is tracked during this visit only.</p></div><div class="arcade-stats"><div><strong id="quiz-score">0</strong><span>Points</span></div><div><strong id="quiz-streak">0</strong><span>Streak</span></div><div><strong id="quiz-progress">0 / 6</strong><span>Questions</span></div></div><div class="quiz-panel"><div class="quiz-header"><span id="quiz-module">MODULE 1 · FACTORY FLOW</span><span id="quiz-counter">QUESTION 1 OF 6</span></div><h3 id="quiz-question">Which station engraves a metal business card?</h3><div class="quiz-answers" id="quiz-answers"></div><p aria-live="polite" id="quiz-feedback" role="status"></p><div class="quiz-footer"><div class="quiz-badges" id="quiz-badges"></div><button disabled="" id="quiz-next" type="button">Next question →</button><button id="quiz-restart" type="button">Restart quiz</button></div></div><p class="source-note">This educational quiz does not certify safe machine operation. Instructor authorization and official procedures are still required.</p></div></section>
+<section class="section prusa-hero" id="prusa-xl">
+<div class="container">
+<div class="section-heading reveal">
+<p class="eyebrow">Machine Agentification Learning Center</p>
+<h2>Original Prusa XL 3D Printer</h2>
+<p>A living technical learning resource for understanding the Original Prusa XL, its role in the IntelliMake Phase 1 Factory, its major subsystems, operating workflow, safety considerations, controls, and future automation opportunities.</p>
+<div class="prusa-badges"><span>CoreXY</span><span>360 × 360 × 360 mm build volume</span><span>1–5 toolheads</span><span>FFF/FDM additive manufacturing</span></div>
+</div>
+<div class="learning-grid reveal">
+<article class="learning-card"><h3>Machine Overview</h3><p>The Original Prusa XL is a large-format fused-filament 3D printer built around a CoreXY motion system. It uses the Nextruder direct-drive extruder, a 16-segment heatbed, removable magnetic print sheets, automatic mesh bed leveling, and can be configured with one, two, or five toolheads.</p></article>
+<article class="learning-card"><h3>Why It Matters</h3><p>For IntelliMake, additive manufacturing can turn a digital customer design into a physical customized component. In a connected production system, that part can then move to downstream handling, laser processing, inspection, shipping, and packing.</p></article>
+</div>
+</div>
+</section>
+<section class="section assembly-section" id="assembly-lab">
+<div class="container">
+<div class="section-heading"><p class="eyebrow">Hands-on learning · manufacturer-guided</p><h2>Assembly &amp; first-run procedure lab</h2><p>Follow the actual sequence on this page. Choose the printer's delivered configuration before starting. This walkthrough describes an <strong>assembled XL that requires final setup</strong>, not a semi-assembled kit or an upgrade conversion. For those versions, use the matching manufacturer manual. Never operate without lab authorization and supervision.</p></div>
+<div class="assembly-toolbar"><label for="assembly-config">Printer configuration</label><select id="assembly-config"><option value="single">Single Tool — assembled</option><option value="dual">Dual Head — assembled</option><option selected="" value="five">Five Head — assembled</option></select><span aria-live="polite" id="assembly-count">Step 1 of 15</span><button id="assembly-reset" type="button">Restart guide</button></div>
+<div class="assembly-layout"><div class="assembly-main"><div class="assembly-topline"><span class="assembly-number" id="assembly-number">01</span><span id="assembly-phase">Unboxing</span></div><h3 id="assembly-title">Prepare the work area</h3><p id="assembly-description"></p><div class="assembly-warning" id="assembly-warning"></div><div class="assembly-check"><label><input id="assembly-check" type="checkbox"/> I reviewed this step and the linked official instruction.</label></div><div class="assembly-actions"><button id="assembly-prev" type="button">← Previous</button><button id="assembly-next" type="button">Next step →</button></div><a href="https://help.prusa3d.com/product/xl/assembly-manuals_272" id="assembly-source" rel="noopener noreferrer" target="_blank">View matching official Prusa instruction ↗</a></div><aside class="assembly-sidebar"><h3>Full assembly roadmap</h3><ol id="assembly-roadmap"></ol><p class="source-note">A learning checklist, not a certification or replacement for the current manufacturer manual. Exact screw counts, connector locations, and cable routing depend on model revision.</p></aside></div>
+<div class="assembly-photos"><figure><img alt="Actual IntelliMake five-toolhead Prusa XL printer" src="IMG_4099.jpg"/><figcaption>Actual lab Prusa XL — compare installed tools, display, frame and print sheet to the guide.</figcaption></figure><figure><img alt="Conceptual IntelliMake production cell" src="intellimake-concept-production-cell.png"/><figcaption>Proposed factory cell — AI-generated concept visualization, not a photograph of completed equipment.</figcaption></figure></div>
+</div>
+</section>
+<section class="section section-dark" id="factory-role">
+<div class="container">
+<div class="section-heading reveal"><p class="eyebrow">02 • Factory Integration</p><h2>Role in the IntelliMake Phase 1 Factory</h2><p>The course factory architecture identifies the Prusa 3D Printer as station S7 and shows it as part of a future personalized-product extension. The diagram below is course-provided system context; machine-specific facts elsewhere on this page are verified against Prusa documentation.</p></div>
+<figure class="factory-figure reveal">
+<svg aria-label="IntelliMake Phase 1 factory stations around the Prusa XL" class="factory-svg" role="img" viewbox="0 0 960 280">
+<rect fill="#f7f4ea" height="280" rx="16" width="960"></rect>
+<text fill="#7a5c12" font-family="DM Sans, sans-serif" font-size="14" font-weight="700" x="32" y="36">INTELLIMAKE PHASE 1 · AUTONOMOUS PRODUCTION CONTEXT</text>
+<g font-family="DM Sans, sans-serif" font-size="13" text-anchor="middle">
+<rect fill="#111" height="64" rx="10" width="140" x="30" y="70"></rect><text fill="#f0d77b" x="100" y="108">Order / CAD</text>
+<rect fill="#d4af37" height="64" rx="10" width="160" x="210" y="70"></rect><text fill="#111" font-weight="700" x="290" y="108">S7 Prusa XL</text>
+<rect fill="#111" height="64" rx="10" width="150" x="410" y="70"></rect><text fill="#f0d77b" x="485" y="108">S6 Robot</text>
+<rect fill="#111" height="64" rx="10" width="150" x="600" y="70"></rect><text fill="#f0d77b" x="675" y="108">S4/S5 Laser</text>
+<rect fill="#111" height="64" rx="10" width="140" x="790" y="70"></rect><text fill="#f0d77b" x="860" y="108">S8 Ship</text>
+<path d="M170 102 H210 M370 102 H410 M560 102 H600 M750 102 H790" stroke="#9f7d18" stroke-width="3"></path>
+<text fill="#333" font-size="14" x="480" y="190">Future polymer product: S7 → S6 → compatible marking → inspect → pack</text>
+<text fill="#666" font-size="12" x="480" y="220">Course factory architecture. Machine facts on this page are verified against Prusa XL documentation.</text>
+</g>
+</svg>
+<figcaption>Source context: IntelliMake Phase 1 Factory — Autonomous Production Demonstrator. Diagram rebuilt here so the site stays complete without a missing image file.</figcaption>
+</figure>
+<div aria-label="Future 3D printed product flow" class="factory-flow reveal"><div class="flow-node">Customer Order</div><div class="flow-node">Custom 3D Design</div><div class="flow-node primary">S7 • Prusa XL Printing</div><div class="flow-node">S6 • Robot Handling</div><div class="flow-node">S4/S5 • Laser Processing</div><div class="flow-node">Inspection</div><div class="flow-node">S8 • Shipping</div><div class="flow-node">Packing</div></div>
+</div>
+</section>
+<section class="section factory-explorer" id="factory-explorer"><div class="container"><div class="section-heading"><p class="eyebrow">IntelliMake digital twin · course architecture</p><h2>Explore the real Phase 1 factory</h2><p>Click a station to learn its purpose and see the relevant lab photo. Select a workflow to animate its proposed progression. The original diagram below is the authoritative course architecture; this explorer is an educational model.</p></div>
+<div class="factory-switch"><button class="active" id="flow-metal" type="button">Current concept: metal card laser engraving</button><button id="flow-polymer" type="button">Future extension: 3D-printed product</button><button id="flow-play" type="button">▶ Play route</button><button id="flow-stop" type="button">■ Reset</button></div>
+<div class="station-grid" id="station-grid"></div><div class="factory-detail"><img alt="IntelliMake conceptual factory layout" id="station-photo" src="intellimake-concept-production-cell.png"/><div><p class="eyebrow" id="station-type">Factory station</p><h3 id="station-title">Select a station</h3><p id="station-detail">Choose a station above to view its role and equipment photo.</p><p aria-live="polite" class="route-caption" id="route-caption">Select a workflow and press Play route.</p></div></div>
+<figure class="course-diagram"><img alt="IntelliMake Phase 1 Factory Autonomous Production Demonstrator course diagram showing S1 through S11, cameras and current and future workflows" src="intellimake-phase1-factory.png"/><figcaption>Source: IntelliMake Phase 1 Factory: Autonomous Production Demonstrator (course-provided diagram). S7 is a future production extension.</figcaption></figure>
+<div class="assembly-photos"><figure class="concept-wide"><img alt="Proposed fully integrated IntelliMake production cell" src="intellimake-concept-production-cell.png"/><figcaption>AI-generated concept visualization, not an as-built or validated installation. S7 is a future polymer-printing extension.</figcaption></figure></div>
+</div></section>
+<section class="section" id="card-studio">
+<div class="container">
+<div class="section-heading reveal">
+<p class="eyebrow">Product Studio · Live Simulation</p>
+<h2>Design a personalized metal-look business card.</h2>
+<p>
             Type a name and watch the Prusa XL job update in real time. The XL is an FFF/FDM
-            printer: it melts 1.75&nbsp;mm filament, it does not mill solid metal plate.
+            printer: it melts 1.75 mm filament, it does not mill solid metal plate.
             Some specialty filaments may provide a metallic appearance, subject to verified compatibility
             that polishes to a metallic card, plus dual-color logos and QR relief with a second toolhead.
           </p>
-        </div>
-
-        <div class="studio-grid reveal">
-          <form id="card-form" class="studio-form" autocomplete="off">
-            <label>Name
-              <input id="card-name" type="text" maxlength="28" value="Gelisa Pace" />
-            </label>
-            <label>Title
-              <input id="card-title" type="text" maxlength="36" value="Industrial &amp; Systems Engineer" />
-            </label>
-            <label>Company / lab
-              <input id="card-company" type="text" maxlength="32" value="IntelliMake · Wayne State" />
-            </label>
-            <label>Finish (filament)
+</div>
+<div class="studio-grid reveal">
+<form autocomplete="off" class="studio-form" id="card-form">
+<label>Name
+              <input id="card-name" maxlength="28" type="text" value="Gelisa Pace"/>
+</label>
+<label>Title
+              <input id="card-title" maxlength="36" type="text" value="Industrial &amp; Systems Engineer"/>
+</label>
+<label>Company / lab
+              <input id="card-company" maxlength="32" type="text" value="IntelliMake · Wayne State"/>
+</label>
+<label>Finish (filament)
               <select id="card-finish">
-                <option value="copper">Copper-look PLA · illustrative finish</option>
-                <option value="bronze">Bronze-look PLA · illustrative finish</option>
-                <option value="steel">Steel-look PLA · illustrative finish</option>
-                <option value="gold">Gold silk PLA · presentation finish</option>
-                <option value="petg">Black PETG · durable engineering card</option>
-              </select>
-            </label>
-            <label>Card style
+<option value="copper">Copper-look PLA · illustrative finish</option>
+<option value="bronze">Bronze-look PLA · illustrative finish</option>
+<option value="steel">Steel-look PLA · illustrative finish</option>
+<option value="gold">Gold silk PLA · presentation finish</option>
+<option value="petg">Black PETG · durable engineering card</option>
+</select>
+</label>
+<label>Card style
               <select id="card-style">
-                <option value="raised">Raised name + recessed QR</option>
-                <option value="dual">Dual-tool logo + metal body</option>
-                <option value="thin">Thin 0.8 mm wallet card</option>
-              </select>
-            </label>
-            <label>Layer height
+<option value="raised">Raised name + recessed QR</option>
+<option value="dual">Dual-tool logo + metal body</option>
+<option value="thin">Thin 0.8 mm wallet card</option>
+</select>
+</label>
+<label>Layer height
               <select id="card-layer">
-                <option value="0.15">0.15 mm · finer detail</option>
-                <option value="0.20" selected>0.20 mm · production</option>
-                <option value="0.28">0.28 mm · faster batch</option>
-              </select>
-            </label>
-            <button class="btn btn-gold" type="button" id="send-to-factory">Send this job to the factory sim</button>
-            <p class="studio-hint">Standard card envelope: 89 × 51 mm. Estimate uses a conservative FDM model for class demonstration, not a PrusaSlicer quote.</p>
-          </form>
-
-          <div class="studio-preview">
-            <div class="card-stage">
-              <article id="metal-card" class="metal-card finish-copper" aria-live="polite">
-                <span class="card-mark">XL</span>
-                <h3 id="preview-name">Gelisa Pace</h3>
-                <p id="preview-title">Industrial &amp; Systems Engineer</p>
-                <p id="preview-company">IntelliMake · Wayne State</p>
-                <div class="card-footer">
-                  <span id="preview-finish">Copper-filled PLA</span>
-                  <span class="qr-block" aria-hidden="true"></span>
-                </div>
-              </article>
-            </div>
-            <dl class="estimate" id="print-estimate">
-              <div><dt>Build volume used</dt><dd id="est-size">89 × 51 × 1.2 mm</dd></div>
-              <div><dt>Est. print time</dt><dd id="est-time">42 min</dd></div>
-              <div><dt>Filament</dt><dd id="est-filament">6.4 g</dd></div>
-              <div><dt>Tools needed</dt><dd id="est-tools">1 Nextruder</dd></div>
-            </dl>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="capabilities" class="section section-dark">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">What the machine can actually build</p>
-          <h2>Everything the Prusa XL is good at — shown honestly.</h2>
-          <p>Filter by job type. Each card is a real FDM capability of the Original Prusa XL, not a metal mill or CNC punch.</p>
-        </div>
-        <div class="cap-filters reveal" role="group" aria-label="Filter print capabilities">
-          <button type="button" class="active" data-cap="all">All</button>
-          <button type="button" data-cap="product">Custom products</button>
-          <button type="button" data-cap="factory">Factory tooling</button>
-          <button type="button" data-cap="multi">Multi-tool</button>
-          <button type="button" data-cap="large">Large format</button>
-        </div>
-        <div class="cap-grid reveal" id="cap-grid">
-          <article class="cap-card" data-cap="product"><h3>Metal-look business cards</h3><p>Metallic-looking polymer prototype cards; actual filament suitability and post-processing require verification.</p></article>
-          <article class="cap-card" data-cap="product"><h3>Nameplates &amp; QR tags</h3><p>Raised lettering and recessed QR pads for asset tags, lab badges, and kit labels.</p></article>
-          <article class="cap-card" data-cap="product"><h3>Color-split logos</h3><p>Dual or five-head ToolChanger prints a rigid body in one Nextruder and a logo/inlay in another — no paint step.</p></article>
-          <article class="cap-card" data-cap="factory"><h3>Assembly jigs</h3><p>PETG or ABS-like filaments for locating fixtures that hold parts during laser marking or inspection.</p></article>
-          <article class="cap-card" data-cap="factory"><h3>Gripper fingers</h3><p>Custom S6 robot fingertips sized to a business-card stack or a unique prototype geometry.</p></article>
-          <article class="cap-card" data-cap="factory"><h3>Nesting trays</h3><p>Print-in-place trays so a batch of cards stays oriented for the robot pick.</p></article>
-          <article class="cap-card" data-cap="multi"><h3>Soluble / breakaway support</h3><p>A second tool can lay support in a different material so overhangs on badges and housings stay clean.</p></article>
-          <article class="cap-card" data-cap="multi"><h3>Rigid + flexible</h3><p>TPU living hinge or gasket on a PETG body in one programmed job.</p></article>
-          <article class="cap-card" data-cap="large"><h3>360 mm housings</h3><p>One-piece covers, ducts, and display stands that would otherwise be split across several printers.</p></article>
-          <article class="cap-card" data-cap="large"><h3>Batch nests</h3><p>Many small cards tiled across the 360×360 bed, using segmented heatbed tiles only where parts sit.</p></article>
-          <article class="cap-card" data-cap="product"><h3>Functional prototypes</h3><p>Snap-fits, bosses, and click-together enclosures in PLA or PETG before any metal tooling is cut.</p></article>
-          <article class="cap-card" data-cap="factory"><h3>Go / no-go gauges</h3><p>Quick dimensional checks for the inspection station after laser marking.</p></article>
-        </div>
-        <p class="source-note">Cannot do on this machine: solid-metal stamping, CNC engraving of sheet metal, or powder-bed metal AM. Downstream S4/S5 lasers can add marks after the polymer/metal-composite card is printed.</p>
-      </div>
-    </section>
-
-
-<section id="live-cell" class="section cell-section"><div class="container">
- <div class="section-heading"><p class="eyebrow">NEW · IntelliMake Production Cell / Interactive Digital Twin</p><h2>Watch the complete factory move.</h2><p>Follow a moving workpiece through the full station layout. The robotic arms, conveyors, laser and printer are animated teaching illustrations, not live equipment telemetry. Select either process to see the correct route.</p></div>
- <div class="cell-controls" role="group" aria-label="Cell simulation controls"><button id="cell-metal" class="active" type="button">01 · Metal business card</button><button id="cell-poly" type="button">02 · Future 3D-printed part</button><button id="cell-play" type="button">▶ Run cell</button><button id="cell-pause" type="button">Ⅱ Pause</button><button id="cell-reset" type="button">↺ Reset</button><label>Speed <select id="cell-speed"><option value="1">1×</option><option value="1.8">1.8×</option><option value="3">3×</option></select></label></div>
- <div class="cell-shell"><div class="cell-topline"><span class="cell-live">● EDUCATIONAL DIGITAL TWIN</span><strong id="cell-status" aria-live="polite">Ready · Select Run cell</strong><span id="cell-step">0 / 0</span></div>
- <svg id="cell-svg" viewBox="0 0 1100 590" role="img" aria-label="Complete IntelliMake factory with incoming conveyor, xArm 850, staging, laser conveyor, F1 Ultra laser, xArm 6, Prusa XL, outbound conveyor, packing and monitoring">
- <defs><pattern id="cell-grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#243244" stroke-width="1"/></pattern><linearGradient id="floor" x2="1" y2="1"><stop stop-color="#131c2b"/><stop offset="1" stop-color="#0b1019"/></linearGradient><linearGradient id="goldbed"><stop stop-color="#ffda64"/><stop offset="1" stop-color="#b7770c"/></linearGradient></defs>
- <rect width="1100" height="590" rx="22" fill="url(#floor)"/><rect width="1100" height="590" fill="url(#cell-grid)" opacity=".7"/>
- <text x="35" y="36" class="cell-caption">INTELLIMAKE · PHASE 1 / AUTONOMOUS PRODUCTION DEMONSTRATOR</text>
- <path id="cell-route-line" d="" fill="none" stroke="#f9b521" stroke-width="5" stroke-dasharray="10 12" opacity=".75"/>
- <g id="cell-machines"></g>
- <g id="cell-workpiece" transform="translate(90 235)"><ellipse rx="25" ry="10" cy="18" fill="#000" opacity=".45"/><rect x="-19" y="-12" width="38" height="24" rx="3" fill="#f7c44c" stroke="#fff3b2" stroke-width="2"/><text x="0" y="4" text-anchor="middle" font-size="11" font-weight="800" fill="#251504">GP</text></g>
- <g transform="translate(950 46)"><rect width="112" height="54" rx="8" fill="#1d2a39" stroke="#5b7a93"/><rect x="10" y="9" width="49" height="32" rx="3" fill="#113a47" stroke="#50d6d3"/><path d="M18 26L27 18L36 29L49 16" stroke="#4de0b8" stroke-width="2" fill="none"/><text x="65" y="23" font-size="12" fill="#fff">S11</text><text x="65" y="38" font-size="9" fill="#f8c34d">VISION</text></g>
- <g transform="translate(35 528)"><rect width="1030" height="44" rx="8" fill="#0b111d" stroke="#3d4c62"/><text x="18" y="27" font-size="13" fill="#d9e3f1">FLOW:</text><text id="cell-route-label" x="75" y="27" font-size="13" fill="#ffc14b">Receiving → Laser engraving → Packing (S7 bypassed)</text></g>
- </svg>
- <div class="cell-readout"><div><small>CURRENT OPERATION</small><strong id="cell-operation">Awaiting order</strong></div><div><small>WORKPIECE</small><strong id="cell-material">Metal card blank</strong></div><div><small>STATION</small><strong id="cell-station">—</strong></div></div></div>
- <p class="source-note">Layout based on the course-provided IntelliMake Phase 1 Factory diagram. The Prusa XL at S7 is a future extension; this visual simulation does not establish that robot handoffs, autonomous laser processing or machine-to-machine interfaces have been tested.</p>
- </div></section>
-
-    <section id="factory-sim" class="section">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Digital automation · station-to-station</p>
-          <h2>Run the personalized-card factory.</h2>
-          <p>This simulation follows one card order through IntelliMake. Status chips update as S7 prints, S6 handles, lasers mark, and shipping closes the loop.</p>
-        </div>
-        <div class="sim-wrap reveal">
-          <div class="sim-toolbar">
-            <button type="button" id="sim-start">Start run</button>
-            <button type="button" id="sim-pause">Pause</button>
-            <button type="button" id="sim-reset">Reset</button>
-            <span id="sim-clock" class="sim-clock">T+0:00</span>
-            <span id="sim-job" class="status-chip">No job loaded</span>
-          </div>
-          <ol class="sim-stations" id="sim-stations">
-            <li data-station="order"><strong>Order intake</strong><span>Waiting</span></li>
-            <li data-station="slice"><strong>PrusaSlicer / G-code</strong><span>Idle</span></li>
-            <li data-station="s7"><strong>S7 Prusa XL</strong><span>Idle</span></li>
-            <li data-station="cool"><strong>Cool &amp; sheet release</strong><span>Idle</span></li>
-            <li data-station="s6"><strong>S6 robot handling</strong><span>Idle</span></li>
-            <li data-station="laser"><strong>S4/S5 laser mark</strong><span>Idle</span></li>
-            <li data-station="inspect"><strong>Inspection</strong><span>Idle</span></li>
-            <li data-station="ship"><strong>S8 ship &amp; pack</strong><span>Idle</span></li>
-          </ol>
-          <p id="sim-log" class="sim-log" role="status" aria-live="polite">Press Start run, or design a card and send it here.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="components" class="section">
-      <div class="container">
-        <div class="section-heading reveal"><p class="eyebrow">03 • Major Components</p><h2>Subsystems that work together.</h2></div>
-        <div class="component-grid reveal">
-          <article class="component-card"><h3>CoreXY Motion</h3><p>The XY motion system positions the active toolhead across the print area while the Z system controls layer height.</p></article>
-          <article class="component-card"><h3>Nextruder</h3><p>A direct-drive extrusion system feeds 1.75 mm filament into the hotend so material can be melted and deposited accurately.</p></article>
-          <article class="component-card"><h3>Segmented Heatbed</h3><p>Sixteen individually controlled heatbed tiles support a large print area while helping manage heat efficiently.</p></article>
-          <article class="component-card"><h3>Loadcell Sensor</h3><p>The nozzle/loadcell system supports automatic first-layer calibration and mesh bed leveling over the active print area.</p></article>
-          <article class="component-card"><h3>ToolChanger</h3><p>Multi-tool XL configurations can dock and select independent Nextruders, enabling multi-material or multi-nozzle workflows.</p></article>
-          <article class="component-card"><h3>Electronics & Interface</h3><p>The printer coordinates motion, heaters, sensors and job execution through its electronics, firmware, display and supported network/USB workflow.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="how-it-works" class="section section-dark">
-      <div class="container">
-        <div class="section-heading reveal"><p class="eyebrow">04 • Interactive Teaching Tool</p><h2>How the Prusa XL operates.</h2><p>Use the controls to walk through a simplified printing cycle. This is an educational schematic, not a substitute for the official operating or safety manual.</p></div>
-        <div class="config-tabs reveal" role="tablist" aria-label="Prusa XL configuration"><button class="active" data-config="single" type="button">Single Tool</button><button data-config="dual" type="button">Dual Head</button><button data-config="five" type="button">Five Head</button></div>
-        <div id="config-panel" class="config-panel reveal"><strong>Single Tool:</strong> One Nextruder performs the print. This is the simplest configuration for single-material jobs.</div>
-        <div class="printer-lab reveal">
-          <div class="printer-stage" aria-label="Simplified animated Prusa XL printing schematic">
-            <div class="printer-frame"><div class="rail"></div><div class="dock d1 hidden">T2</div><div class="dock d2 hidden">T3</div><div class="dock d3 hidden">T4+</div><div id="toolhead" class="toolhead">T1<div class="nozzle"></div></div><div class="print-part" id="print-part"></div><div class="bed"></div></div>
-            <span class="stage-label">Educational schematic • not to scale</span>
-          </div>
-          <aside class="animation-panel">
-            <p class="eyebrow">Operation Animation</p><h3 id="animation-title">Ready to begin</h3><p id="animation-copy">Select Start to follow a simplified digital-to-physical printing workflow.</p>
-            <div class="progress-track"><div id="animation-progress" class="progress-bar"></div></div>
-            <div class="step-list" id="step-list"><span>1 • Prepare digital model</span><span>2 • Slice & generate G-code</span><span>3 • Prepare printer & material</span><span>4 • Calibrate / level</span><span>5 • Heat & extrude</span><span>6 • Build layers</span><span>7 • Complete & remove part</span></div>
-            <div class="animation-controls"><button id="anim-start" type="button">Start</button><button id="anim-pause" type="button">Pause</button><button id="anim-restart" type="button">Restart</button></div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section id="specifications" class="section">
-      <div class="container">
-        <div class="section-heading reveal"><p class="eyebrow">05 • Specifications & Capabilities</p><h2>Original Prusa XL at a glance.</h2></div>
-        <div class="spec-grid reveal"><article class="spec-card"><strong>360 × 360 × 360 mm</strong><span>Build volume</span></article><article class="spec-card"><strong>Up to 5</strong><span>Independent toolheads</span></article><article class="spec-card"><strong>290 °C</strong><span>Maximum nozzle temperature</span></article><article class="spec-card"><strong>120 °C</strong><span>Maximum heatbed temperature</span></article><article class="spec-card"><strong>16</strong><span>Individually controlled heatbed segments</span></article><article class="spec-card"><strong>1.75 mm</strong><span>Filament diameter</span></article></div>
-        <p class="source-note">Specifications shown are for the Original Prusa XL platform and should be checked against the specific lab machine, installed accessories, nozzle and material before operation.</p>
-      </div>
-    </section>
-
-    <section id="operation" class="section section-dark">
-      <div class="container"><div class="section-heading reveal"><p class="eyebrow">06 • Basic Operating Sequence</p><h2>From model to printed part.</h2></div><div class="sequence reveal"><article><h3>Prepare the model</h3><p>Create or obtain a printable 3D model and inspect its geometry and intended material.</p></article><article><h3>Slice the job</h3><p>Use PrusaSlicer with the correct Original Prusa XL profile, tool configuration, nozzle and material settings to generate G-code.</p></article><article><h3>Prepare the printer</h3><p>Verify the correct print sheet, filament, nozzle/tool configuration and a clean, unobstructed machine.</p></article><article><h3>Load and verify the job</h3><p>Transfer the G-code using the supported workflow and verify the printer/job information before starting.</p></article><article><h3>Calibration and heating</h3><p>The printer performs the required preparation, heating and calibration behavior for the configured job.</p></article><article><h3>Monitor the print</h3><p>Observe the first layer and machine status. Do not bypass warnings or place hands near moving/hot components.</p></article><article><h3>Finish safely</h3><p>Allow appropriate cooling, remove the finished part using the correct sheet procedure, and leave the machine ready for the next user.</p></article></div></div>
-    </section>
-
-    <section id="safety" class="section">
-      <div class="container"><div class="section-heading reveal"><p class="eyebrow">07 • Safety</p><h2>Operate from verified instructions.</h2></div><div class="safety-note reveal"><strong>Important:</strong> The nozzle/hotend and heatbed can reach high temperatures and the printer contains moving mechanisms. Read the current Original Prusa XL handbook and your lab's operating rules before use. Do not treat this webpage as a replacement for manufacturer safety instructions, training, or instructor authorization.</div></div>
-    </section>
-
-    <section id="controls" class="section section-dark">
-      <div class="container"><div class="section-heading reveal"><p class="eyebrow">08 • Controls, Communication & Programming</p><h2>How digital instructions reach the machine.</h2><p>PrusaSlicer converts a 3D model and selected process settings into G-code. The XL firmware interprets those instructions to coordinate motion, extrusion, heating and tool behavior. Jobs can use USB and supported network workflows; exact connectivity should be verified on the school's machine.</p></div><div class="factory-flow reveal"><div class="flow-node">3D CAD / Model</div><div class="flow-node">PrusaSlicer</div><div class="flow-node primary">G-code</div><div class="flow-node">XL Firmware & Controls</div><div class="flow-node">Motion</div><div class="flow-node">Extrusion</div><div class="flow-node">Heating & Sensors</div><div class="flow-node">Printed Part</div></div></div>
-    </section>
-
-    <section id="open-questions" class="section">
-      <div class="container"><div class="section-heading reveal"><p class="eyebrow">09 • Limitations & Open Questions</p><h2>What still requires hands-on investigation?</h2><p>These items are intentionally left as lab-verification questions rather than assumptions.</p></div><div class="learning-grid reveal"><article class="question-card"><h3>Installed configuration</h3><p>Is the IntelliMake unit currently single-tool, dual-head, or five-head? Which nozzle sizes and materials are installed?</p></article><article class="question-card"><h3>Network integration</h3><p>Is the lab XL connected by Ethernet, Wi-Fi, Prusa Connect/PrusaLink, USB only, or another controlled workflow?</p></article><article class="question-card"><h3>Automation interface</h3><p>What approved interface will IntelliMake use to trigger jobs, obtain status, or coordinate S7 with S6 robot handling?</p></article><article class="question-card"><h3>Material handling</h3><p>How will a completed print be detected, released, gripped, oriented and transferred safely to the downstream process?</p></article></div></div>
-    </section>
-
-    <section id="resources" class="section section-dark">
-      <div class="container"><div class="section-heading reveal"><p class="eyebrow">10 • Manuals, Videos & Resources</p><h2>Continue learning from official documentation.</h2></div><div class="resource-grid reveal"><article class="resource-card"><h3>XL Knowledge Base</h3><p>Central support hub for the Original Prusa XL, including setup, calibration, operation, maintenance and troubleshooting.</p><a href="https://help.prusa3d.com/product/xl" target="_blank" rel="noopener">Open official XL support ↗</a></article><article class="resource-card"><h3>Assembly Manuals</h3><p>Official assembly and upgrade documentation for single-tool, dual-head and five-head configurations.</p><a href="https://help.prusa3d.com/product/xl/assembly-manuals_272" target="_blank" rel="noopener">View assembly manuals ↗</a></article><article class="resource-card"><h3>Printer Handbook</h3><p>Use the current handbook for manufacturer instructions, operating guidance and safety information.</p><a href="https://help.prusa3d.com/article/printer-handbooks_125045" target="_blank" rel="noopener">Find XL handbook ↗</a></article><article class="resource-card"><h3>Maintenance</h3><p>Official maintenance guidance for keeping the Original Prusa XL in serviceable condition.</p><a href="https://help.prusa3d.com/article/regular-printer-maintenance-xl_401237" target="_blank" rel="noopener">Maintenance guide ↗</a></article><article class="resource-card"><h3>Single → Dual Upgrade</h3><p>Shows how the XL platform adds ToolChanger hardware and a second Nextruder.</p><a href="https://help.prusa3d.com/product/xl/original-prusa-xl-single-head-to-double-head_2097" target="_blank" rel="noopener">View upgrade guide ↗</a></article><article class="resource-card"><h3>Single → Five Upgrade</h3><p>Official guide documenting the five-head upgrade architecture and first-run process.</p><a href="https://help.prusa3d.com/product/xl/original-prusa-xl-single-tool-to-five-head-upgrade_2105" target="_blank" rel="noopener">View upgrade guide ↗</a></article></div><p class="source-note">Primary technical source: Prusa Research official documentation. Factory-integration source: IntelliMake Phase 1 Factory course diagram. Last content review: October 2026.</p></div>
-    </section>
-
-<section id="references-page" class="section references-section"><div class="container"><div class="section-heading"><p class="eyebrow">Sources, verification &amp; credits</p><h2>Sources &amp; references</h2><p>Primary technical claims and assembly stages use manufacturer guidance. IntelliMake station roles and production scenarios are derived from the supplied course diagram. All machine and factory animations are schematic demonstrations, not evidence of validated integration.</p></div><div class="reference-list"><article><strong>Prusa Research — Original Prusa XL Support Hub</strong><a href="https://help.prusa3d.com/product/xl" target="_blank" rel="noopener">help.prusa3d.com/product/xl ↗</a><p>Overview, calibration, use, troubleshooting, maintenance and documentation.</p></article><article><strong>Prusa Research — XL Assembly Manuals</strong><a href="https://help.prusa3d.com/product/xl/assembly-manuals_272" target="_blank" rel="noopener">Configuration-specific assembly manuals ↗</a><p>Choose assembled or semi-assembled instructions for Single Tool, Dual Head or Five Head.</p></article><article><strong>Prusa Research — Printer Handbooks</strong><a href="https://help.prusa3d.com/article/printer-handbooks_125045" target="_blank" rel="noopener">Official handbooks ↗</a><p>Safety, first run, controls and operation.</p></article><article><strong>Prusa Research — XL Maintenance</strong><a href="https://help.prusa3d.com/article/regular-printer-maintenance-xl_401237" target="_blank" rel="noopener">Maintenance guidance ↗</a><p>Inspection and maintenance; confirm applicability to installed hardware.</p></article><article><strong>Prusa Research — Prusa Connect and PrusaLink</strong><a href="https://help.prusa3d.com/article/prusa-connect-and-prusalink-explained_302608" target="_blank" rel="noopener">Network controls overview ↗</a><p>Remote and local-network concepts; actual lab configuration remains to be verified.</p></article><article><strong>IntelliMake course-provided factory diagram</strong><p><em>IntelliMake Phase 1 Factory: Autonomous Production Demonstrator.</em> Source of station numbering, production scenarios and S7 future-extension designation.</p></article><article><strong>IntelliMake laboratory photographs</strong><p>Student-supplied actual Prusa XL photograph used for anatomy; AI-generated conceptual factory image replaces the cluttered workstation photographs. The concept image does not depict verified automation.</p></article></div></div></section>
-    <section id="contact" class="section contact-section">
-      <div class="container contact-card reveal">
-        <div>
-          <p class="eyebrow">Let's Connect</p>
-          <h2>Building better systems starts with better questions.</h2>
-          <p>
+<option value="0.15">0.15 mm · finer detail</option>
+<option selected="" value="0.20">0.20 mm · production</option>
+<option value="0.28">0.28 mm · faster batch</option>
+</select>
+</label>
+<button class="btn btn-gold" id="send-to-factory" type="button">Send this job to the factory sim</button>
+<p class="studio-hint">Standard card envelope: 89 × 51 mm. Estimate uses a conservative FDM model for class demonstration, not a PrusaSlicer quote.</p>
+</form>
+<div class="studio-preview">
+<div class="card-stage">
+<article aria-live="polite" class="metal-card finish-copper" id="metal-card">
+<span class="card-mark">XL</span>
+<h3 id="preview-name">Gelisa Pace</h3>
+<p id="preview-title">Industrial &amp; Systems Engineer</p>
+<p id="preview-company">IntelliMake · Wayne State</p>
+<div class="card-footer">
+<span id="preview-finish">Copper-filled PLA</span>
+<span aria-hidden="true" class="qr-block"></span>
+</div>
+</article>
+</div>
+<dl class="estimate" id="print-estimate">
+<div><dt>Build volume used</dt><dd id="est-size">89 × 51 × 1.2 mm</dd></div>
+<div><dt>Est. print time</dt><dd id="est-time">42 min</dd></div>
+<div><dt>Filament</dt><dd id="est-filament">6.4 g</dd></div>
+<div><dt>Tools needed</dt><dd id="est-tools">1 Nextruder</dd></div>
+</dl>
+</div>
+</div>
+</div>
+</section>
+<section class="section section-dark" id="capabilities">
+<div class="container">
+<div class="section-heading reveal">
+<p class="eyebrow">What the machine can actually build</p>
+<h2>Everything the Prusa XL is good at — shown honestly.</h2>
+<p>Filter by job type. Each card is a real FDM capability of the Original Prusa XL, not a metal mill or CNC punch.</p>
+</div>
+<div aria-label="Filter print capabilities" class="cap-filters reveal" role="group">
+<button class="active" data-cap="all" type="button">All</button>
+<button data-cap="product" type="button">Custom products</button>
+<button data-cap="factory" type="button">Factory tooling</button>
+<button data-cap="multi" type="button">Multi-tool</button>
+<button data-cap="large" type="button">Large format</button>
+</div>
+<div class="cap-grid reveal" id="cap-grid">
+<article class="cap-card" data-cap="product"><h3>Metal-look business cards</h3><p>Metallic-looking polymer prototype cards; actual filament suitability and post-processing require verification.</p></article>
+<article class="cap-card" data-cap="product"><h3>Nameplates &amp; QR tags</h3><p>Raised lettering and recessed QR pads for asset tags, lab badges, and kit labels.</p></article>
+<article class="cap-card" data-cap="product"><h3>Color-split logos</h3><p>Dual or five-head ToolChanger prints a rigid body in one Nextruder and a logo/inlay in another — no paint step.</p></article>
+<article class="cap-card" data-cap="factory"><h3>Assembly jigs</h3><p>PETG or ABS-like filaments for locating fixtures that hold parts during laser marking or inspection.</p></article>
+<article class="cap-card" data-cap="factory"><h3>Gripper fingers</h3><p>Custom S6 robot fingertips sized to a business-card stack or a unique prototype geometry.</p></article>
+<article class="cap-card" data-cap="factory"><h3>Nesting trays</h3><p>Print-in-place trays so a batch of cards stays oriented for the robot pick.</p></article>
+<article class="cap-card" data-cap="multi"><h3>Soluble / breakaway support</h3><p>A second tool can lay support in a different material so overhangs on badges and housings stay clean.</p></article>
+<article class="cap-card" data-cap="multi"><h3>Rigid + flexible</h3><p>TPU living hinge or gasket on a PETG body in one programmed job.</p></article>
+<article class="cap-card" data-cap="large"><h3>360 mm housings</h3><p>One-piece covers, ducts, and display stands that would otherwise be split across several printers.</p></article>
+<article class="cap-card" data-cap="large"><h3>Batch nests</h3><p>Many small cards tiled across the 360×360 bed, using segmented heatbed tiles only where parts sit.</p></article>
+<article class="cap-card" data-cap="product"><h3>Functional prototypes</h3><p>Snap-fits, bosses, and click-together enclosures in PLA or PETG before any metal tooling is cut.</p></article>
+<article class="cap-card" data-cap="factory"><h3>Go / no-go gauges</h3><p>Quick dimensional checks for the inspection station after laser marking.</p></article>
+</div>
+<p class="source-note">Cannot do on this machine: solid-metal stamping, CNC engraving of sheet metal, or powder-bed metal AM. Downstream S4/S5 lasers can add marks after the polymer/metal-composite card is printed.</p>
+</div>
+</section>
+<section class="section cell-section" id="live-cell"><div class="container">
+<div class="section-heading"><p class="eyebrow">NEW · IntelliMake Production Cell / Interactive Digital Twin</p><h2>Watch the complete factory move.</h2><p>Follow a moving workpiece through the full station layout. The robotic arms, conveyors, laser and printer are animated teaching illustrations, not live equipment telemetry. Select either process to see the correct route.</p></div>
+<div aria-label="Cell simulation controls" class="cell-controls" role="group"><button class="active" id="cell-metal" type="button">01 · Metal business card</button><button id="cell-poly" type="button">02 · Future 3D-printed part</button><button id="cell-play" type="button">▶ Run cell</button><button id="cell-pause" type="button">Ⅱ Pause</button><button id="cell-reset" type="button">↺ Reset</button><label>Speed <select id="cell-speed"><option value="1">1×</option><option value="1.8">1.8×</option><option value="3">3×</option></select></label></div>
+<div class="cell-shell"><div class="cell-topline"><span class="cell-live">● EDUCATIONAL DIGITAL TWIN</span><strong aria-live="polite" id="cell-status">Ready · Select Run cell</strong><span id="cell-step">0 / 0</span></div>
+<svg aria-label="Complete IntelliMake factory with incoming conveyor, xArm 850, staging, laser conveyor, F1 Ultra laser, xArm 6, Prusa XL, outbound conveyor, packing and monitoring" id="cell-svg" role="img" viewbox="0 0 1100 590">
+<defs><pattern height="34" id="cell-grid" patternunits="userSpaceOnUse" width="34"><path d="M34 0H0V34" fill="none" stroke="#243244" stroke-width="1"></path></pattern><lineargradient id="floor" x2="1" y2="1"><stop stop-color="#131c2b"></stop><stop offset="1" stop-color="#0b1019"></stop></lineargradient><lineargradient id="goldbed"><stop stop-color="#ffda64"></stop><stop offset="1" stop-color="#b7770c"></stop></lineargradient></defs>
+<rect fill="url(#floor)" height="590" rx="22" width="1100"></rect><rect fill="url(#cell-grid)" height="590" opacity=".7" width="1100"></rect>
+<text class="cell-caption" x="35" y="36">INTELLIMAKE · PHASE 1 / AUTONOMOUS PRODUCTION DEMONSTRATOR</text>
+<path d="" fill="none" id="cell-route-line" opacity=".75" stroke="#f9b521" stroke-dasharray="10 12" stroke-width="5"></path>
+<g id="cell-machines"></g>
+<g id="cell-workpiece" transform="translate(90 235)"><ellipse cy="18" fill="#000" opacity=".45" rx="25" ry="10"></ellipse><rect fill="#f7c44c" height="24" rx="3" stroke="#fff3b2" stroke-width="2" width="38" x="-19" y="-12"></rect><text fill="#251504" font-size="11" font-weight="800" text-anchor="middle" x="0" y="4">GP</text></g>
+<g transform="translate(950 46)"><rect fill="#1d2a39" height="54" rx="8" stroke="#5b7a93" width="112"></rect><rect fill="#113a47" height="32" rx="3" stroke="#50d6d3" width="49" x="10" y="9"></rect><path d="M18 26L27 18L36 29L49 16" fill="none" stroke="#4de0b8" stroke-width="2"></path><text fill="#fff" font-size="12" x="65" y="23">S11</text><text fill="#f8c34d" font-size="9" x="65" y="38">VISION</text></g>
+<g transform="translate(35 528)"><rect fill="#0b111d" height="44" rx="8" stroke="#3d4c62" width="1030"></rect><text fill="#d9e3f1" font-size="13" x="18" y="27">FLOW:</text><text fill="#ffc14b" font-size="13" id="cell-route-label" x="75" y="27">Receiving → Laser engraving → Packing (S7 bypassed)</text></g>
+</svg>
+<div class="cell-readout"><div><small>CURRENT OPERATION</small><strong id="cell-operation">Awaiting order</strong></div><div><small>WORKPIECE</small><strong id="cell-material">Metal card blank</strong></div><div><small>STATION</small><strong id="cell-station">—</strong></div></div></div>
+<p class="source-note">Layout based on the course-provided IntelliMake Phase 1 Factory diagram. The Prusa XL at S7 is a future extension; this visual simulation does not establish that robot handoffs, autonomous laser processing or machine-to-machine interfaces have been tested.</p>
+</div></section>
+<section class="section" id="factory-sim">
+<div class="container">
+<div class="section-heading reveal">
+<p class="eyebrow">Digital automation · station-to-station</p>
+<h2>Run the personalized-card factory.</h2>
+<p>This simulation follows one card order through IntelliMake. Status chips update as S7 prints, S6 handles, lasers mark, and shipping closes the loop.</p>
+</div>
+<div class="sim-wrap reveal">
+<div class="sim-toolbar">
+<button id="sim-start" type="button">Start run</button>
+<button id="sim-pause" type="button">Pause</button>
+<button id="sim-reset" type="button">Reset</button>
+<span class="sim-clock" id="sim-clock">T+0:00</span>
+<span class="status-chip" id="sim-job">No job loaded</span>
+</div>
+<ol class="sim-stations" id="sim-stations">
+<li data-station="order"><strong>Order intake</strong><span>Waiting</span></li>
+<li data-station="slice"><strong>PrusaSlicer / G-code</strong><span>Idle</span></li>
+<li data-station="s7"><strong>S7 Prusa XL</strong><span>Idle</span></li>
+<li data-station="cool"><strong>Cool &amp; sheet release</strong><span>Idle</span></li>
+<li data-station="s6"><strong>S6 robot handling</strong><span>Idle</span></li>
+<li data-station="laser"><strong>S4/S5 laser mark</strong><span>Idle</span></li>
+<li data-station="inspect"><strong>Inspection</strong><span>Idle</span></li>
+<li data-station="ship"><strong>S8 ship &amp; pack</strong><span>Idle</span></li>
+</ol>
+<p aria-live="polite" class="sim-log" id="sim-log" role="status">Press Start run, or design a card and send it here.</p>
+</div>
+</div>
+</section>
+<section class="section" id="components">
+<div class="container">
+<div class="section-heading reveal"><p class="eyebrow">03 • Major Components</p><h2>Subsystems that work together.</h2></div>
+<div class="component-grid reveal">
+<article class="component-card"><h3>CoreXY Motion</h3><p>The XY motion system positions the active toolhead across the print area while the Z system controls layer height.</p></article>
+<article class="component-card"><h3>Nextruder</h3><p>A direct-drive extrusion system feeds 1.75 mm filament into the hotend so material can be melted and deposited accurately.</p></article>
+<article class="component-card"><h3>Segmented Heatbed</h3><p>Sixteen individually controlled heatbed tiles support a large print area while helping manage heat efficiently.</p></article>
+<article class="component-card"><h3>Loadcell Sensor</h3><p>The nozzle/loadcell system supports automatic first-layer calibration and mesh bed leveling over the active print area.</p></article>
+<article class="component-card"><h3>ToolChanger</h3><p>Multi-tool XL configurations can dock and select independent Nextruders, enabling multi-material or multi-nozzle workflows.</p></article>
+<article class="component-card"><h3>Electronics &amp; Interface</h3><p>The printer coordinates motion, heaters, sensors and job execution through its electronics, firmware, display and supported network/USB workflow.</p></article>
+</div>
+</div>
+</section>
+<section class="section section-dark" id="how-it-works">
+<div class="container">
+<div class="section-heading reveal"><p class="eyebrow">04 • Interactive Teaching Tool</p><h2>How the Prusa XL operates.</h2><p>Use the controls to walk through a simplified printing cycle. This is an educational schematic, not a substitute for the official operating or safety manual.</p></div>
+<div aria-label="Prusa XL configuration" class="config-tabs reveal" role="tablist"><button class="active" data-config="single" type="button">Single Tool</button><button data-config="dual" type="button">Dual Head</button><button data-config="five" type="button">Five Head</button></div>
+<div class="config-panel reveal" id="config-panel"><strong>Single Tool:</strong> One Nextruder performs the print. This is the simplest configuration for single-material jobs.</div>
+<div class="printer-lab reveal">
+<div aria-label="Simplified animated Prusa XL printing schematic" class="printer-stage">
+<div class="printer-frame"><div class="rail"></div><div class="dock d1 hidden">T2</div><div class="dock d2 hidden">T3</div><div class="dock d3 hidden">T4+</div><div class="toolhead" id="toolhead">T1<div class="nozzle"></div></div><div class="print-part" id="print-part"></div><div class="bed"></div></div>
+<span class="stage-label">Educational schematic • not to scale</span>
+</div>
+<aside class="animation-panel">
+<p class="eyebrow">Operation Animation</p><h3 id="animation-title">Ready to begin</h3><p id="animation-copy">Select Start to follow a simplified digital-to-physical printing workflow.</p>
+<div class="progress-track"><div class="progress-bar" id="animation-progress"></div></div>
+<div class="step-list" id="step-list"><span>1 • Prepare digital model</span><span>2 • Slice &amp; generate G-code</span><span>3 • Prepare printer &amp; material</span><span>4 • Calibrate / level</span><span>5 • Heat &amp; extrude</span><span>6 • Build layers</span><span>7 • Complete &amp; remove part</span></div>
+<div class="animation-controls"><button id="anim-start" type="button">Start</button><button id="anim-pause" type="button">Pause</button><button id="anim-restart" type="button">Restart</button></div>
+</aside>
+</div>
+</div>
+</section>
+<section class="section" id="specifications">
+<div class="container">
+<div class="section-heading reveal"><p class="eyebrow">05 • Specifications &amp; Capabilities</p><h2>Original Prusa XL at a glance.</h2></div>
+<div class="spec-grid reveal"><article class="spec-card"><strong>360 × 360 × 360 mm</strong><span>Build volume</span></article><article class="spec-card"><strong>Up to 5</strong><span>Independent toolheads</span></article><article class="spec-card"><strong>290 °C</strong><span>Maximum nozzle temperature</span></article><article class="spec-card"><strong>120 °C</strong><span>Maximum heatbed temperature</span></article><article class="spec-card"><strong>16</strong><span>Individually controlled heatbed segments</span></article><article class="spec-card"><strong>1.75 mm</strong><span>Filament diameter</span></article></div>
+<p class="source-note">Specifications shown are for the Original Prusa XL platform and should be checked against the specific lab machine, installed accessories, nozzle and material before operation.</p>
+</div>
+</section>
+<section class="section section-dark" id="operation">
+<div class="container"><div class="section-heading reveal"><p class="eyebrow">06 • Basic Operating Sequence</p><h2>From model to printed part.</h2></div><div class="sequence reveal"><article><h3>Prepare the model</h3><p>Create or obtain a printable 3D model and inspect its geometry and intended material.</p></article><article><h3>Slice the job</h3><p>Use PrusaSlicer with the correct Original Prusa XL profile, tool configuration, nozzle and material settings to generate G-code.</p></article><article><h3>Prepare the printer</h3><p>Verify the correct print sheet, filament, nozzle/tool configuration and a clean, unobstructed machine.</p></article><article><h3>Load and verify the job</h3><p>Transfer the G-code using the supported workflow and verify the printer/job information before starting.</p></article><article><h3>Calibration and heating</h3><p>The printer performs the required preparation, heating and calibration behavior for the configured job.</p></article><article><h3>Monitor the print</h3><p>Observe the first layer and machine status. Do not bypass warnings or place hands near moving/hot components.</p></article><article><h3>Finish safely</h3><p>Allow appropriate cooling, remove the finished part using the correct sheet procedure, and leave the machine ready for the next user.</p></article></div></div>
+</section>
+<section class="section" id="safety">
+<div class="container"><div class="section-heading reveal"><p class="eyebrow">07 • Safety</p><h2>Operate from verified instructions.</h2></div><div class="safety-note reveal"><strong>Important:</strong> The nozzle/hotend and heatbed can reach high temperatures and the printer contains moving mechanisms. Read the current Original Prusa XL handbook and your lab's operating rules before use. Do not treat this webpage as a replacement for manufacturer safety instructions, training, or instructor authorization.</div></div>
+</section>
+<section class="section section-dark" id="controls">
+<div class="container"><div class="section-heading reveal"><p class="eyebrow">08 • Controls, Communication &amp; Programming</p><h2>How digital instructions reach the machine.</h2><p>PrusaSlicer converts a 3D model and selected process settings into G-code. The XL firmware interprets those instructions to coordinate motion, extrusion, heating and tool behavior. Jobs can use USB and supported network workflows; exact connectivity should be verified on the school's machine.</p></div><div class="factory-flow reveal"><div class="flow-node">3D CAD / Model</div><div class="flow-node">PrusaSlicer</div><div class="flow-node primary">G-code</div><div class="flow-node">XL Firmware &amp; Controls</div><div class="flow-node">Motion</div><div class="flow-node">Extrusion</div><div class="flow-node">Heating &amp; Sensors</div><div class="flow-node">Printed Part</div></div></div>
+</section>
+<section class="section" id="open-questions">
+<div class="container"><div class="section-heading reveal"><p class="eyebrow">09 • Limitations &amp; Open Questions</p><h2>What still requires hands-on investigation?</h2><p>These items are intentionally left as lab-verification questions rather than assumptions.</p></div><div class="learning-grid reveal"><article class="question-card"><h3>Installed configuration</h3><p>Is the IntelliMake unit currently single-tool, dual-head, or five-head? Which nozzle sizes and materials are installed?</p></article><article class="question-card"><h3>Network integration</h3><p>Is the lab XL connected by Ethernet, Wi-Fi, Prusa Connect/PrusaLink, USB only, or another controlled workflow?</p></article><article class="question-card"><h3>Automation interface</h3><p>What approved interface will IntelliMake use to trigger jobs, obtain status, or coordinate S7 with S6 robot handling?</p></article><article class="question-card"><h3>Material handling</h3><p>How will a completed print be detected, released, gripped, oriented and transferred safely to the downstream process?</p></article></div></div>
+</section>
+<section class="section section-dark" id="resources">
+<div class="container"><div class="section-heading reveal"><p class="eyebrow">10 • Manuals, Videos &amp; Resources</p><h2>Continue learning from official documentation.</h2></div><div class="resource-grid reveal"><article class="resource-card"><h3>XL Knowledge Base</h3><p>Central support hub for the Original Prusa XL, including setup, calibration, operation, maintenance and troubleshooting.</p><a href="https://help.prusa3d.com/product/xl" rel="noopener" target="_blank">Open official XL support ↗</a></article><article class="resource-card"><h3>Assembly Manuals</h3><p>Official assembly and upgrade documentation for single-tool, dual-head and five-head configurations.</p><a href="https://help.prusa3d.com/product/xl/assembly-manuals_272" rel="noopener" target="_blank">View assembly manuals ↗</a></article><article class="resource-card"><h3>Printer Handbook</h3><p>Use the current handbook for manufacturer instructions, operating guidance and safety information.</p><a href="https://help.prusa3d.com/article/printer-handbooks_125045" rel="noopener" target="_blank">Find XL handbook ↗</a></article><article class="resource-card"><h3>Maintenance</h3><p>Official maintenance guidance for keeping the Original Prusa XL in serviceable condition.</p><a href="https://help.prusa3d.com/article/regular-printer-maintenance-xl_401237" rel="noopener" target="_blank">Maintenance guide ↗</a></article><article class="resource-card"><h3>Single → Dual Upgrade</h3><p>Shows how the XL platform adds ToolChanger hardware and a second Nextruder.</p><a href="https://help.prusa3d.com/product/xl/original-prusa-xl-single-head-to-double-head_2097" rel="noopener" target="_blank">View upgrade guide ↗</a></article><article class="resource-card"><h3>Single → Five Upgrade</h3><p>Official guide documenting the five-head upgrade architecture and first-run process.</p><a href="https://help.prusa3d.com/product/xl/original-prusa-xl-single-tool-to-five-head-upgrade_2105" rel="noopener" target="_blank">View upgrade guide ↗</a></article></div><p class="source-note">Primary technical source: Prusa Research official documentation. Factory-integration source: IntelliMake Phase 1 Factory course diagram. Last content review: October 2026.</p></div>
+</section>
+<section class="section references-section" id="references-page"><div class="container"><div class="section-heading"><p class="eyebrow">Sources, verification &amp; credits</p><h2>Sources &amp; references</h2><p>Primary technical claims and assembly stages use manufacturer guidance. IntelliMake station roles and production scenarios are derived from the supplied course diagram. All machine and factory animations are schematic demonstrations, not evidence of validated integration.</p></div><div class="reference-list"><article><strong>Prusa Research — Original Prusa XL Support Hub</strong><a href="https://help.prusa3d.com/product/xl" rel="noopener" target="_blank">help.prusa3d.com/product/xl ↗</a><p>Overview, calibration, use, troubleshooting, maintenance and documentation.</p></article><article><strong>Prusa Research — XL Assembly Manuals</strong><a href="https://help.prusa3d.com/product/xl/assembly-manuals_272" rel="noopener" target="_blank">Configuration-specific assembly manuals ↗</a><p>Choose assembled or semi-assembled instructions for Single Tool, Dual Head or Five Head.</p></article><article><strong>Prusa Research — Printer Handbooks</strong><a href="https://help.prusa3d.com/article/printer-handbooks_125045" rel="noopener" target="_blank">Official handbooks ↗</a><p>Safety, first run, controls and operation.</p></article><article><strong>Prusa Research — XL Maintenance</strong><a href="https://help.prusa3d.com/article/regular-printer-maintenance-xl_401237" rel="noopener" target="_blank">Maintenance guidance ↗</a><p>Inspection and maintenance; confirm applicability to installed hardware.</p></article><article><strong>Prusa Research — Prusa Connect and PrusaLink</strong><a href="https://help.prusa3d.com/article/prusa-connect-and-prusalink-explained_302608" rel="noopener" target="_blank">Network controls overview ↗</a><p>Remote and local-network concepts; actual lab configuration remains to be verified.</p></article><article><strong>IntelliMake course-provided factory diagram</strong><p><em>IntelliMake Phase 1 Factory: Autonomous Production Demonstrator.</em> Source of station numbering, production scenarios and S7 future-extension designation.</p></article><article><strong>IntelliMake laboratory photographs</strong><p>Student-supplied actual Prusa XL photograph used for anatomy; AI-generated conceptual factory image replaces the cluttered workstation photographs. The concept image does not depict verified automation.</p></article></div></div></section>
+<section class="section m2-section" id="m2-operate"><div class="container"><p class="eyebrow">Station 7 · M2 · December 4, 2026</p><h2>Operate Your Machine</h2><p>Gelisa Pace · Wayne State University · IE 6000 Digital Automation</p><div class="m2-tile"><h3>Instructor-approved practical demonstration</h3><p>The assigned five-toolhead Original Prusa XL remained unavailable due to a Puppy Discovery Error. The Bambu Lab X1 Carbon was approved for the practical demonstration using black PLA. M1 remains focused on the Prusa XL; the following procedures apply to the X1 Carbon.</p></div><h3>Operating workflow</h3><ol class="m2-steps"><li>Inspect the work area, power cord, build plate, filament and required safeguards; confirm authorization and PPE.</li><li>Connect power, switch on and verify LCD initialization and absence of unresolved alarms.</li><li>Prepare the approved STL in slicing software, export compatible G-code print file, transfer to microSD and safely eject.</li><li>Insert microSD, select the file and filament on the LCD, verify settings and press Print.</li><li>Observe nozzle cleaning, automatic bed leveling and extrusion calibration as enabled.</li><li>Monitor first-layer adhesion, temperatures, progress and alarms; use pause, resume or controlled stop as needed.</li><li>After completion or cancellation, wait for post-print routines and safe cooldown. Observe purging into the rear chute as applicable.</li><li>Remove part safely, inspect dimensions, clean waste and work area, record issues and power off; unplug if required.</li></ol><h3>Test 1 · Successful 3DBenchy production</h3><p>Completed a black PLA Benchy and inspected it using a digital caliper.</p><div class="m2-grid"><div class="m2-tile"><strong>61.10 mm</strong><span>Length</span></div><div class="m2-tile"><strong>30.85 mm</strong><span>Width</span></div><div class="m2-tile"><strong>47.98 mm</strong><span>Height</span></div></div><p>Standard unscaled reference dimensions are 60 × 31 × 48 mm; model scale and acceptance tolerances were not verified.</p><h3>Test 2 · Dinosaur puzzle / controlled cancellation</h3><p>Demonstrated monitoring, pause, resume, cancellation, cooldown, waste removal and shutdown. Observed progress: 15%, 17%, 50% and 51%.</p><div class="m2-grid"><div class="m2-tile"><strong>220–221°C</strong><span>Nozzle</span></div><div class="m2-tile"><strong>55°C</strong><span>Bed</span></div><div class="m2-tile"><strong>39–40°C</strong><span>Chamber</span></div></div><h3>Abnormal conditions</h3><div class="m2-grid"><div class="m2-tile"><h4>Filament jam — encountered</h4><p>Machine alarm. Pause or stop, read warning and follow approved manufacturer guidance; seek authorized assistance for internal clearing.</p><figure class="m2-fault-photo"><a href="m2/4515.webp"><img alt="Filament jam evidence" loading="lazy" src="m2/4515.webp"/></a><figcaption>Filament feeding system during the demonstration. The operator reported a jam alarm; the internal obstruction is not visible in this photograph.</figcaption></figure></div><div class="m2-tile"><h4>Spaghetti failure — encountered</h4><p>Machine alarm. Pause or cancel, wait for safe cooldown, remove failed material and inspect the plate before retrying.</p><figure class="m2-fault-photo"><a href="m2/4549.webp"><img alt="Spaghetti failure evidence" loading="lazy" src="m2/4549.webp"/></a><figcaption>Loose, tangled filament inside the build chamber following a spaghetti failure.</figcaption></figure></div></div><p>Exact alarm codes, confirmed causes and recovery actions were not recorded. The deliberate cancellation test was separate from these faults.</p><div aria-label="Abnormal-condition response table" class="m2-table-scroll" role="region" tabindex="0"><table class="m2-response"><caption>Abnormal-condition response table</caption><thead><tr><th scope="col">Condition / status</th><th scope="col">How detected</th><th scope="col">Immediate safe response</th><th scope="col">Likely cause (not confirmed)</th><th scope="col">Recovery procedure</th></tr></thead><tbody><tr><th scope="row">Filament jam — encountered</th><td>Machine alarm; interrupted or restricted extrusion.</td><td>Pause or stop; read alarm; keep clear of hot and moving parts.</td><td>Obstructed filament path, tangled spool or nozzle blockage.</td><td>Follow approved on-screen and manufacturer guidance; request authorized assistance for internal clearing. Verify extrusion before restarting.</td></tr><tr><th scope="row">Spaghetti failure — encountered</th><td>Machine alarm; loose or tangled deposited filament.</td><td>Pause or cancel; do not reach into moving machine.</td><td>Part detachment, poor adhesion or deposition failure.</td><td>Wait for safe cooldown; remove failed material, inspect and clean plate; verify approved settings before retry.</td></tr><tr><th scope="row">Poor first-layer adhesion — potential</th><td>Lifting, shifting or uneven first layer.</td><td>Pause or cancel if adhesion is inadequate.</td><td>Dirty plate or unsuitable first-layer settings.</td><td>Cool, clean and reseat plate; verify material and approved profile.</td></tr><tr><th scope="row">Temperature abnormality — potential</th><td>Temperature warning or unexpected readings.</td><td>Stop safely; keep clear of heated surfaces.</td><td>Heater, sensor or control fault.</td><td>Notify authorized personnel; do not restart until cleared.</td></tr><tr><th scope="row">Communication loss — potential</th><td>Connection warning or unavailable status.</td><td>Check local display; safely stop if status cannot be verified.</td><td>Network or controller issue.</td><td>Restore approved connection and verify readiness before restart.</td></tr><tr><th scope="row">Unexpected motion — potential</th><td>Collision, unusual noise or motion.</td><td>Stop safely; keep clear; follow lab emergency procedure if needed.</td><td>Obstruction or positioning fault.</td><td>Request authorized inspection; restart only after clearance.</td></tr></tbody></table></div><h3>Photographic evidence</h3><div class="m2-gallery"><figure><a href="m2/4532.jpg"><img alt="LCD menu" loading="lazy" src="m2/4532.jpg"/></a><figcaption>LCD menu</figcaption></figure><figure><a href="m2/4559.webp"><img alt="3DBenchy touchscreen at 81 percent progress" loading="lazy" src="m2/4559.webp"/></a><figcaption>3DBenchy print interface — 81% complete; nozzle 220°C, bed 55°C, chamber 40°C.</figcaption></figure><figure><a href="m2/4550.jpg"><img alt="Benchy print monitoring" loading="lazy" src="m2/4550.jpg"/></a><figcaption>Benchy print monitoring</figcaption></figure><figure><a href="m2/4563.jpg"><img alt="Completed Benchy on build plate" loading="lazy" src="m2/4563.jpg"/></a><figcaption>Completed Benchy on build plate</figcaption></figure><figure><a href="m2/4574.jpg"><img alt="Digital caliper inspection" loading="lazy" src="m2/4574.jpg"/></a><figcaption>Digital caliper inspection</figcaption></figure><figure><a href="m2/4576.jpg"><img alt="Dimensional inspection" loading="lazy" src="m2/4576.jpg"/></a><figcaption>Dimensional inspection</figcaption></figure><figure><a href="m2/4577.jpg"><img alt="Dimensional inspection" loading="lazy" src="m2/4577.jpg"/></a><figcaption>Dimensional inspection</figcaption></figure><figure><a href="m2/4573.jpg"><img alt="Collected filament waste" loading="lazy" src="m2/4573.jpg"/></a><figcaption>Collected filament waste</figcaption></figure></div><h3>Demonstration videos</h3><p>Operator-recorded demonstration clips from December 4, 2026.</p><div class="m2-video-grid"><figure><video aria-label="Operating demonstration 1" controls="" playsinline="" preload="metadata"><source src="m2/demo-4554.mp4" type="video/mp4"/>Your browser does not support video playback.</video><figcaption>Operating demonstration 1 · <a download="" href="m2/demo-4554.mp4">Download MP4</a></figcaption></figure><figure><video aria-label="Operating demonstration 2" controls="" playsinline="" preload="metadata"><source src="m2/demo-4558.mp4" type="video/mp4"/>Your browser does not support video playback.</video><figcaption>Operating demonstration 2 · <a download="" href="m2/demo-4558.mp4">Download MP4</a></figcaption></figure><figure><video aria-label="Operating demonstration 3" controls="" playsinline="" preload="metadata"><source src="m2/demo-4525.mp4" type="video/mp4"/>Your browser does not support video playback.</video><figcaption>Operating demonstration 3 · <a download="" href="m2/demo-4525.mp4">Download MP4</a></figcaption></figure></div><h3>Submission documents</h3><div class="m2-documents"><article class="m2-doc"><h4>Standard operating procedure</h4><p><a href="m2/M2_Bambu_X1_SOP.pdf" rel="noopener" target="_blank">Open PDF</a> · <a download="" href="m2/M2_Bambu_X1_SOP.pdf">Download PDF ↓</a></p><div class="m2-doc-pages"><a href="m2/M2_Bambu_X1_SOP-page-1.webp" rel="noopener" target="_blank"><img alt="Standard operating procedure — page 1" loading="lazy" src="m2/M2_Bambu_X1_SOP-page-1.webp"/></a><a href="m2/M2_Bambu_X1_SOP-page-2.webp" rel="noopener" target="_blank"><img alt="Standard operating procedure — page 2" loading="lazy" src="m2/M2_Bambu_X1_SOP-page-2.webp"/></a><a href="m2/M2_Bambu_X1_SOP-page-3.webp" rel="noopener" target="_blank"><img alt="Standard operating procedure — page 3" loading="lazy" src="m2/M2_Bambu_X1_SOP-page-3.webp"/></a></div></article><article class="m2-doc"><h4>Pre-operation &amp; shutdown checklist</h4><p><a href="m2/M2_One_Page_Checklist.pdf" rel="noopener" target="_blank">Open PDF</a> · <a download="" href="m2/M2_One_Page_Checklist.pdf">Download PDF ↓</a></p><div class="m2-doc-pages"><a href="m2/M2_One_Page_Checklist-page-1.webp" rel="noopener" target="_blank"><img alt="Pre-operation &amp; shutdown checklist — page 1" loading="lazy" src="m2/M2_One_Page_Checklist-page-1.webp"/></a></div></article><article class="m2-doc"><h4>Abnormal-condition response table</h4><p><a href="m2/M2_Abnormal_Condition_Response.pdf" rel="noopener" target="_blank">Open PDF</a> · <a download="" href="m2/M2_Abnormal_Condition_Response.pdf">Download PDF ↓</a></p><div class="m2-doc-pages"><a href="m2/M2_Abnormal_Condition_Response-page-1.webp" rel="noopener" target="_blank"><img alt="Abnormal-condition response table — page 1" loading="lazy" src="m2/M2_Abnormal_Condition_Response-page-1.webp"/></a></div></article><article class="m2-doc"><h4>Technical operating report</h4><p><a href="m2/M2_Technical_Operating_Report.pdf" rel="noopener" target="_blank">Open PDF</a> · <a download="" href="m2/M2_Technical_Operating_Report.pdf">Download PDF ↓</a></p><div class="m2-doc-pages"><a href="m2/M2_Technical_Operating_Report-page-1.webp" rel="noopener" target="_blank"><img alt="Technical operating report — page 1" loading="lazy" src="m2/M2_Technical_Operating_Report-page-1.webp"/></a><a href="m2/M2_Technical_Operating_Report-page-2.webp" rel="noopener" target="_blank"><img alt="Technical operating report — page 2" loading="lazy" src="m2/M2_Technical_Operating_Report-page-2.webp"/></a></div></article></div><p>Manufacturer guidance: <a href="https://wiki.bambulab.com/en/x1">Bambu Lab X1 knowledge base</a>. Follow approved lab procedures.</p><h3>Project phases</h3><div class="m2-grid"><div class="m2-tile"><strong><a href="#m3-program">M3 · Program Your Machine</a></strong><span>Documented and physically tested</span></div><div class="m2-tile"><strong>M4 · Agentify Your Machine</strong><span>Upcoming project phase</span></div></div></div></section>
+<section class="section m2-section" id="m2-additional-evidence"><div class="container"><p class="eyebrow">M2 · Actual laboratory photographs</p><h2>Illustrated operating guide</h2><p>Follow the X1 Carbon workflow from model selection to shutdown. Select any photograph to view it at full size. Utility screens document available functions, not necessarily completed maintenance cycles.</p><p>The 192-layer, 25-minute demonstration shown here is separate from the M3 baseline and optimized trials. The 12.2 g value is machine-reported, not independently weighed.</p><h3>00 · 3D model selection and preparation</h3><p>These model-selection and preparation photographs illustrate the digital workflow using the 3DBenchy example; they are not evidence of the exact 192-layer demonstration file.</p><div class="evidence-grid"><figure><a href="m2/evidence/model-workflow-1.webp" rel="noopener" target="_blank"><img alt="Select a 3D model on MakerWorld" loading="lazy" src="m2/evidence/model-workflow-1.webp"/></a><figcaption><strong>Select a 3D model on MakerWorld</strong><br/>Choose the desired model, review its description and license. This example shows the original public-domain 3DBenchy CAD STEP listing.</figcaption></figure><figure><a href="m2/evidence/model-workflow-2.webp" rel="noopener" target="_blank"><img alt="Download STL/CAD files" loading="lazy" src="m2/evidence/model-workflow-2.webp"/></a><figcaption><strong>Download STL/CAD files</strong><br/>Use the Download STL/CAD Files option and save the desired supported model file to the computer.</figcaption></figure><figure><a href="m2/evidence/model-workflow-3.webp" rel="noopener" target="_blank"><img alt="Import and configure in Bambu Studio" loading="lazy" src="m2/evidence/model-workflow-3.webp"/></a><figcaption><strong>Import and configure in Bambu Studio</strong><br/>Open the model in Prepare, select the X1 Carbon, build plate and filament profile. Configure print parameters, then select Slice plate. Review the Preview toolpaths and export the sliced print file before transferring it to microSD.</figcaption></figure></div><p>After slicing and exporting the compatible print file, continue with file transfer and filament setup below.</p><h3>01 · File transfer and filament setup</h3><div class="evidence-grid"><figure><a href="m2/evidence/evidence-4528.webp" rel="noopener" target="_blank"><img alt="USB-C microSD card reader" loading="lazy" src="m2/evidence/evidence-4528.webp"/></a><figcaption><strong>USB-C microSD card reader</strong><br>Transfer the compatible sliced print file from the computer to the microSD card; safely eject the card.</br></figcaption></figure><figure><a href="m2/evidence/evidence-4531.webp" rel="noopener" target="_blank"><img alt="Printer microSD slot" loading="lazy" src="m2/evidence/evidence-4531.webp"/></a><figcaption><strong>Printer microSD slot</strong><br>Insert the card into the slot on the right side of the touchscreen.</br></figcaption></figure><figure><a href="m2/evidence/evidence-4534.webp" rel="noopener" target="_blank"><img alt="Filament loading screen" loading="lazy" src="m2/evidence/evidence-4534.webp"/></a><figcaption><strong>Filament loading screen</strong><br>Select the correct PLA source. The screen shows nozzle heating toward 250°C for loading, feeding and purging.</br></figcaption></figure></div><h3>02 · Calibration and machine utilities</h3><div class="evidence-grid"><figure><a href="m2/evidence/evidence-4540.webp" rel="noopener" target="_blank"><img alt="Utilities — Calibrate" loading="lazy" src="m2/evidence/evidence-4540.webp"/></a><figcaption><strong>Utilities — Calibrate</strong><br/>Open the calibration menu when required.</figcaption></figure><figure><a href="m2/evidence/evidence-4541.webp" rel="noopener" target="_blank"><img alt="Calibration step selection" loading="lazy" src="m2/evidence/evidence-4541.webp"/></a><figcaption><strong>Calibration step selection</strong><br/>Bed leveling, motor noise calibration, Micro LiDAR calibration and resonance frequency identification are available.</figcaption></figure><figure><a href="m2/evidence/evidence-4542.webp" rel="noopener" target="_blank"><img alt="Additional utilities" loading="lazy" src="m2/evidence/evidence-4542.webp"/></a><figcaption><strong>Additional utilities</strong><br/>Device self-test and filament drying are available maintenance functions.</figcaption></figure><figure><a href="m2/evidence/evidence-4543.webp" rel="noopener" target="_blank"><img alt="Device self-test" loading="lazy" src="m2/evidence/evidence-4543.webp"/></a><figcaption><strong>Device self-test</strong><br/>Diagnostic menu for identifying equipment faults.</figcaption></figure><figure><a href="m2/evidence/evidence-4544.webp" rel="noopener" target="_blank"><img alt="Filament drying" loading="lazy" src="m2/evidence/evidence-4544.webp"/></a><figcaption><strong>Filament drying</strong><br/>Material-specific drying menu; PETG/PETG-CF is shown. This is not a PLA drying recommendation or proof of a completed drying cycle.</figcaption></figure></div><h3>03 · Automatic print preparation</h3><div class="evidence-grid"><figure><a href="m2/evidence/evidence-4550.webp" rel="noopener" target="_blank"><img alt="Heatbed preheating" loading="lazy" src="m2/evidence/evidence-4550.webp"/></a><figcaption><strong>Heatbed preheating</strong><br/>16% progress; nozzle 231°C, bed 54°C, chamber 40°C.</figcaption></figure><figure><a href="m2/evidence/evidence-4551.webp" rel="noopener" target="_blank"><img alt="Nozzle tip cleaning" loading="lazy" src="m2/evidence/evidence-4551.webp"/></a><figcaption><strong>Nozzle tip cleaning</strong><br/>19% progress; nozzle 200°C, bed 55°C, chamber 40°C.</figcaption></figure><figure><a href="m2/evidence/evidence-4552.webp" rel="noopener" target="_blank"><img alt="Automatic bed leveling" loading="lazy" src="m2/evidence/evidence-4552.webp"/></a><figcaption><strong>Automatic bed leveling</strong><br/>20% progress; nozzle 140°C, bed 55°C, chamber 40°C. Extrusion calibration is listed as the next stage.</figcaption></figure><figure><a href="m2/evidence/evidence-4553.webp" rel="noopener" target="_blank"><img alt="First-layer inspection" loading="lazy" src="m2/evidence/evidence-4553.webp"/></a><figcaption><strong>First-layer inspection</strong><br/>27% progress, layer 2 of 192; inspection notification, not a fault alarm.</figcaption></figure></div><h3>04 · Active printing and completion</h3><div class="evidence-grid"><figure><a href="m2/evidence/evidence-4556.webp" rel="noopener" target="_blank"><img alt="Active material deposition" loading="lazy" src="m2/evidence/evidence-4556.webp"/></a><figcaption><strong>Active material deposition</strong><br/>The toolhead builds the black PLA hull layer by layer.</figcaption></figure><figure><a href="m2/evidence/evidence-4559.webp" rel="noopener" target="_blank"><img alt="Printing progress" loading="lazy" src="m2/evidence/evidence-4559.webp"/></a><figcaption><strong>Printing progress</strong><br/>81% progress, layer 118 of 192; nozzle 220°C, bed 55°C, chamber 40°C.</figcaption></figure><figure><a href="m2/evidence/evidence-4562.webp" rel="noopener" target="_blank"><img alt="Completed Benchy on build plate" loading="lazy" src="m2/evidence/evidence-4562.webp"/></a><figcaption><strong>Completed Benchy on build plate</strong><br/>The finished hull, cabin and chimney are visible.</figcaption></figure><figure><a href="m2/evidence/evidence-4561.webp" rel="noopener" target="_blank"><img alt="Print complete" loading="lazy" src="m2/evidence/evidence-4561.webp"/></a><figcaption><strong>Print complete</strong><br/>Machine displays 25 minutes and 12.2 g; no problem boxes selected. Nozzle 158°C, bed 53°C, chamber 40°C. Wait for safe cooldown.</figcaption></figure></div><h3>05 · Post-print cleanup and shutdown</h3><div class="evidence-grid"><figure><a href="m2/evidence/evidence-4570.webp" rel="noopener" target="_blank"><img alt="Post-print nozzle cleaning" loading="lazy" src="m2/evidence/evidence-4570.webp"/></a><figcaption><strong>Post-print nozzle cleaning</strong><br/>Toolhead during the operator-reported automatic cleaning routine.</figcaption></figure><figure><a href="m2/evidence/evidence-4565.webp" rel="noopener" target="_blank"><img alt="Rear of printer and purged filament" loading="lazy" src="m2/evidence/evidence-4565.webp"/></a><figcaption><strong>Rear of printer and purged filament</strong><br/>Waste discharged behind the machine; collect only after safe cooldown.</figcaption></figure><figure><a href="m2/evidence/evidence-4571.webp" rel="noopener" target="_blank"><img alt="Rear purge chute" loading="lazy" src="m2/evidence/evidence-4571.webp"/></a><figcaption><strong>Rear purge chute</strong><br/>The circled opening is the waste filament discharge chute.</figcaption></figure><figure><a href="m2/evidence/evidence-4573.webp" rel="noopener" target="_blank"><img alt="Filament waste collection" loading="lazy" src="m2/evidence/evidence-4573.webp"/></a><figcaption><strong>Filament waste collection</strong><br/>Discard cooled waste in the designated laboratory container.</figcaption></figure><figure><a href="m2/evidence/evidence-4586.webp" rel="noopener" target="_blank"><img alt="Cooldown verification" loading="lazy" src="m2/evidence/evidence-4586.webp"/></a><figcaption><strong>Cooldown verification</strong><br/>Home screen shows nozzle 48°C, bed 47°C and chamber 39°C. These are observed readings, not universal safe-handling thresholds.</figcaption></figure><figure><a href="m2/evidence/evidence-4587.webp" rel="noopener" target="_blank"><img alt="Build plate cleanup" loading="lazy" src="m2/evidence/evidence-4587.webp"/></a><figcaption><strong>Build plate cleanup</strong><br/>Remove residual calibration lines after motion stops and the build plate has cooled sufficiently.</figcaption></figure><figure><a href="m2/evidence/evidence-4589.webp" rel="noopener" target="_blank"><img alt="Dispose of filament waste" loading="lazy" src="m2/evidence/evidence-4589.webp"/></a><figcaption><strong>Dispose of filament waste</strong><br/>Place cooled residual filament in the designated laboratory waste container.</figcaption></figure><figure><a href="m2/evidence/evidence-4598.webp" rel="noopener" target="_blank"><img alt="Manual power-off" loading="lazy" src="m2/evidence/evidence-4598.webp"/></a><figcaption><strong>Manual power-off</strong><br/>Use the rear main power switch after cleanup, cooldown and completion of automatic routines.</figcaption></figure></div><h3>06 · Dimensional inspection</h3><div class="evidence-grid"><figure><a href="m2/evidence/evidence-4574.webp" rel="noopener" target="_blank"><img alt="Width" loading="lazy" src="m2/evidence/evidence-4574.webp"/></a><figcaption><strong>Width</strong><br/>Recorded width: 30.85 mm.</figcaption></figure><figure><a href="m2/evidence/evidence-4576.webp" rel="noopener" target="_blank"><img alt="Length" loading="lazy" src="m2/evidence/evidence-4576.webp"/></a><figcaption><strong>Length</strong><br/>Recorded length: 61.10 mm.</figcaption></figure><figure><a href="m2/evidence/evidence-4577.webp" rel="noopener" target="_blank"><img alt="Height" loading="lazy" src="m2/evidence/evidence-4577.webp"/></a><figcaption><strong>Height</strong><br/>Recorded height: 47.98 mm.</figcaption></figure></div></div></section><section class="section m2-section" id="m3-program"><div class="container"><p class="eyebrow">Station 7 · M3 · Program</p><h2>Manufacturing program development &amp; validation</h2><p>Gelisa Pace · IE 6000 · Bambu Lab X1 Carbon · Black PLA · Physical trials December 10, 2026</p><div class="m2-tile"><h3>Actual laboratory equipment</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px"><figure><img alt="Bambu Lab X1 Carbon with AMS and enclosure closed" src="m3/x1c-closed.webp" style="width:100%;max-height:440px;object-fit:contain"/><figcaption>Bambu Lab X1 Carbon with AMS — laboratory equipment used for M2 and M3.</figcaption></figure><figure><img alt="X1 Carbon with open enclosure showing build plate and touchscreen" src="m3/x1c-open.webp" style="width:100%;max-height:440px;object-fit:contain"/><figcaption>Open enclosure — AMS, touchscreen, build plate and printing chamber visible.</figcaption></figure></div></div><div class="m2-tile"><h3>Engineering change log</h3><p>V1.0 establishes a baseline. V2.0 increases layer height from 0.20 to 0.24 mm and reduces sparse infill from 15% to 10%. These changes were tested together; individual effects cannot be isolated.</p><table class="m3-table"><thead><tr><th>Metric</th><th>V1.0 baseline</th><th>V2.0 optimized</th></tr></thead><tbody><tr><th>Layer height</th><td>0.20 mm</td><td>0.24 mm</td></tr><tr><th>Sparse infill</th><td>15%</td><td>10%</td></tr><tr><th>Layers</th><td>240</td><td>200</td></tr><tr><th>Estimated model time</th><td>31m 31s</td><td>27m 47s</td></tr><tr><th>Estimated total time</th><td>38m 47s</td><td>34m 59s</td></tr><tr><th>Machine displayed duration</th><td>38 min</td><td>34 min</td></tr><tr><th>Estimated filament mass</th><td>11.99 g</td><td>12.03 g</td></tr><tr><th>Measured length</th><td>60.39 mm</td><td>60.87 mm</td></tr><tr><th>Measured width</th><td>30.74 mm</td><td>30.75 mm</td></tr><tr><th>Measured height</th><td>48.14 mm</td><td>48.06 mm</td></tr></tbody></table><h3>Results</h3><p>Machine-reported duration decreased by 4 minutes (10.53%). Theoretical throughput increases 11.76% if all other production conditions remain constant. Slicer-estimated total time decreased 9.80%; estimated mass increased 0.04 g. Both prints completed; the optimized sample showed visible stringing. Physical mass was not measured. One trial per version does not establish repeatability. Nominal CAD dimensions and acceptance tolerances require verification; baseline measurements showed variability.</p></div><div class="m2-tile"><h3>Program logic and G-code</h3><p>Load program → preheat → home axes → purge and wipe nozzle → bed leveling → extrusion calibration → first-layer inspection (when enabled) → layer-by-layer deposition → end routine and cooldown → inspect and clean.</p><p>G90/G91 select absolute/relative positioning; M83 selects relative extrusion; G1 commands linear movement; M104/M109 control nozzle temperature without/with waiting; M140/M190 control bed temperature without/with waiting; G28 homes axes. Bambu-specific calibration commands are interpreted from template comments, not independently verified. Original machine templates were retained.</p><h3>Toolpath analysis</h3><p>Estimated outer-wall time fell from 8m12s to 7m19s, sparse infill from 2m07s to 1m19s, and travel from 5m55s to 4m58s. Internal solid infill increased from 3m27s to 3m32s. The combined changes reduce time but do not guarantee better surface finish or strength.</p></div><div class="m2-tile"><h3>Download manufacturing programs</h3><p><a download="" href="m3/M3_V1.0_Baseline_X1C.3mf">M3_V1.0_Baseline_X1C.3mf</a></p><p><a download="" href="m3/M3_V1.0_Baseline_X1C.gcode.3mf">M3_V1.0_Baseline_X1C.gcode.3mf</a></p><p><a download="" href="m3/M3_V2.0_Optimized_X1C.3mf">M3_V2.0_Optimized_X1C.3mf</a></p><p><a download="" href="m3/M3_V2.0_Optimized_X1C.gcode.3mf">M3_V2.0_Optimized_X1C.gcode.3mf</a></p></div><h3>Physical validation evidence</h3><div class="evidence-grid"><figure><a href="m3/evidence-4712.webp"><img alt="Baseline dimensional inspection" loading="lazy" src="m3/evidence-4712.webp"/></a><figcaption>Baseline dimensional inspection</figcaption></figure><figure><a href="m3/evidence-4713.webp"><img alt="Baseline length inspection" loading="lazy" src="m3/evidence-4713.webp"/></a><figcaption>Baseline length inspection</figcaption></figure><figure><a href="m3/evidence-4714.webp"><img alt="Baseline width inspection" loading="lazy" src="m3/evidence-4714.webp"/></a><figcaption>Baseline width inspection</figcaption></figure><figure><a href="m3/evidence-4715.webp"><img alt="Baseline caliper inspection" loading="lazy" src="m3/evidence-4715.webp"/></a><figcaption>Baseline caliper inspection</figcaption></figure><figure><a href="m3/evidence-4716.webp"><img alt="Baseline height inspection" loading="lazy" src="m3/evidence-4716.webp"/></a><figcaption>Baseline height inspection</figcaption></figure><figure><a href="m3/evidence-4717.webp"><img alt="Optimized print completion display" loading="lazy" src="m3/evidence-4717.webp"/></a><figcaption>Optimized print completion display</figcaption></figure><figure><a href="m3/evidence-4718.webp"><img alt="Completed print on build plate" loading="lazy" src="m3/evidence-4718.webp"/></a><figcaption>Completed print on build plate</figcaption></figure><figure><a href="m3/evidence-4719.webp"><img alt="Caliper preparation" loading="lazy" src="m3/evidence-4719.webp"/></a><figcaption>Caliper preparation</figcaption></figure><figure><a href="m3/evidence-4720.webp"><img alt="Optimized length: 60.87 mm; visible cabin stringing" loading="lazy" src="m3/evidence-4720.webp"/></a><figcaption>Optimized length: 60.87 mm; visible cabin stringing</figcaption></figure><figure><a href="m3/evidence-4721.webp"><img alt="Optimized height inspection" loading="lazy" src="m3/evidence-4721.webp"/></a><figcaption>Optimized height inspection</figcaption></figure><figure><a href="m3/evidence-4722.webp"><img alt="Optimized width inspection" loading="lazy" src="m3/evidence-4722.webp"/></a><figcaption>Optimized width inspection</figcaption></figure></div></div></section><section class="section m2-section" id="agent-lab"><div class="container"><p class="eyebrow">M4 · SIMULATED TRAINING</p><h2>AI fault-response lab</h2><p>This educational simulator uses predefined rules, not a live AI model or printer connection. An agent observes signals, evaluates conditions, recommends action and logs its decision. Real equipment actions require authorized operator review.</p><div class="m2-tile"><label for="agent-case">Select a machine scenario</label><select id="agent-case"><option value="normal">Printing normally</option><option value="spaghetti">Suspected spaghetti failure</option><option value="filament">Filament interruption</option><option value="missing">Telemetry unavailable</option><option value="inspection">First-layer inspection in progress</option></select><button class="btn btn-gold" id="agent-run" type="button">Evaluate scenario</button><p aria-live="polite" id="agent-result">Select a scenario to begin.</p><h3>Decision log</h3><ol id="agent-log"></ol></div><p>Further learning: <a href="https://wiki.bambulab.com/en/x1">X1 manufacturer documentation</a>. Live MQTT/API access, permissions and fault detection accuracy remain unverified.</p></div></section><section class="section contact-section" id="contact">
+<div class="container contact-card reveal">
+<div>
+<p class="eyebrow">Let's Connect</p>
+<h2>Building better systems starts with better questions.</h2>
+<p>
             I am continuing to develop my experience in industrial engineering,
             manufacturing systems, digital automation, and process improvement.
           </p>
-        </div>
-
-        <a class="btn btn-gold" href="#home">Back to Top</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-wrap">
-      <p>© <span id="year"></span> Gelisa Pace. Industrial & Systems Engineering Portfolio.</p>
-      <p>Built with GenAI assistance • Deployed with Netlify</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+</div>
+<a class="btn btn-gold" href="#home">Back to Top</a>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-wrap">
+<p>© <span id="year"></span> Gelisa Pace. Industrial &amp; Systems Engineering Portfolio.</p>
+<p>Built with GenAI assistance • Deployed with Netlify</p>
+</div>
+</footer>
+<script src="script.js"></script>
+<script src="training.js"></script></body>
 </html>
