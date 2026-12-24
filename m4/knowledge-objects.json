@@ -1,0 +1,9 @@
+{
+ "status":"DRAFT_LOCAL_NOT_PUBLISHED",
+ "objects":[
+  {"id":"station7-machine-profile","type":"machine_identity","machine":"Original Prusa XL+ 5-tool","station":7,"observedFirmware":"6.10.1","capability":"Named test cube recipe","physicalIntegration":"not established"},
+  {"id":"station7-cube20","type":"approved_recipe_proposal","sizeMm":[20,20,20],"tool":1,"material":"Prusament PLA","layerMm":0.2,"infillPct":15,"estimatedSeconds":960,"estimatedMassGrams":3.64,"estimatedCostUSD":0.10},
+  {"id":"station7-safety-policy","type":"agent_policy","rules":["Reject unknown operation or recipe","Request information for missing fields","Require explicit matching operator approval","Block unavailable equipment","Latch fault after communication loss or interruption","Reset never starts execution"],"scope":"simulation; not safety-rated"},
+  {"id":"station7-physical-diagnostics","type":"commissioning_observation","date":"2026-12-23","ping":{"received":4,"sent":4,"averageMs":11},"http":"timeout","hostname":"resolution failed","usb":"two FAT32 drives not detected by printer","physicalPrint":"not executed","rootCause":"unconfirmed"}
+ ]
+}

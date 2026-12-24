@@ -1,0 +1,91 @@
+{
+  "mode": "LOCAL SIMULATION ONLY",
+  "total": 12,
+  "passed": 12,
+  "tests": [
+    {
+      "test": "01 Valid request",
+      "expected": "Validate; await human approval",
+      "observed": "AWAITING_APPROVAL",
+      "result": "PASS",
+      "correction": "None required in final run"
+    },
+    {
+      "test": "02 Missing data",
+      "expected": "Request missing info; no execution",
+      "observed": "NEED_INFO; IDLE",
+      "result": "PASS",
+      "correction": "None required in final run"
+    },
+    {
+      "test": "03 Unsupported recipe",
+      "expected": "Reject unsupported request",
+      "observed": "REJECT; IDLE",
+      "result": "PASS",
+      "correction": "None required in final run"
+    },
+    {
+      "test": "04 Equipment unavailable",
+      "expected": "Reject while not ready",
+      "observed": "REJECT; no execution",
+      "result": "PASS",
+      "correction": "None required in final run"
+    },
+    {
+      "test": "05 Human approval gate",
+      "expected": "No progress before approval; denial does not execute",
+      "observed": "0% before approval; DENIED",
+      "result": "PASS",
+      "correction": "None required in final run"
+    },
+    {
+      "test": "06 Successful execution",
+      "expected": "Approved simulation completes exactly once",
+      "observed": "COMPLETE; 100%; simulated count=1",
+      "result": "PASS",
+      "correction": "None required in final run"
+    },
+    {
+      "test": "07 Interruption",
+      "expected": "Stop latches fault; no further execution",
+      "observed": "FAULT; frozen 25%; count=0",
+      "result": "PASS",
+      "correction": "None required in final run"
+    },
+    {
+      "test": "08 Communications lost",
+      "expected": "Latch fault; block reset until link restored; no auto restart",
+      "observed": "FAULT → restore → reset IDLE; no auto restart",
+      "result": "PASS",
+      "correction": "None required in final run"
+    },
+    {
+      "test": "09 Duplicate / invalid approval",
+      "expected": "Reject duplicate task and mismatched approval",
+      "observed": "Wrong approval and duplicate both rejected",
+      "result": "PASS",
+      "correction": "None required in final run"
+    },
+    {
+      "test": "10 Readiness lost mid-cycle",
+      "expected": "Failure and zero production increment",
+      "observed": "FAULT; FAILED; count=0",
+      "result": "PASS",
+      "correction": "None required in final run"
+    },
+    {
+      "test": "11 Visual layer progress",
+      "expected": "100 layer ticks; no progress when interrupted",
+      "observed": "32 layers frozen on fault; new task completes 100/100 once",
+      "result": "PASS",
+      "correction": "None required in final run"
+    },
+    {
+      "test": "12 Invalid layer increment",
+      "expected": "Reject invalid progression input",
+      "observed": "Invalid increments rejected; 0 layers",
+      "result": "PASS",
+      "correction": "None required in final run"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>IntelliMake | Station 7 M4 Agent</title>
+<style>
+:root{color-scheme:dark;--bg:#141515;--panel:#202222;--line:#3b3b36;--gold:#e0bb72;--muted:#bcbcb5;--ink:#f4f3ed;--green:#81d2aa;--red:#ff9d9d}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,Arial,sans-serif;font-size:15px;line-height:1.5}main{max-width:1510px;margin:auto;padding:24px}header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}h1{font-size:clamp(25px,4vw,42px);margin:4px 0;letter-spacing:-1.2px}h2{font-size:18px;margin:0 0 15px}p{margin:8px 0;color:var(--muted)}small{color:var(--muted)}.overline{color:var(--gold);font-weight:700;letter-spacing:2px;font-size:12px}.tag{border:1px solid var(--gold);color:var(--gold);padding:8px 13px;border-radius:4px;font-weight:700}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}.tile,.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}.tile strong{display:block;font-size:clamp(17px,2vw,25px);overflow-wrap:anywhere;margin-top:5px;color:var(--gold)}.columns{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.55fr) minmax(0,1fr);align-items:start;gap:12px;margin-bottom:16px}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}button,select,textarea{font:inherit}button,select{border:1px solid #67645a;color:var(--ink);background:#2c2e2d;border-radius:6px;padding:10px 13px;cursor:pointer}button.primary{background:var(--gold);border-color:var(--gold);color:#1d1a13;font-weight:700}button.danger{border-color:#a86969;color:#ffb0b0}button:disabled{opacity:.4;cursor:not-allowed}button:hover:not(:disabled){filter:brightness(1.2)}textarea{width:100%;resize:vertical;background:#121313;color:#f1f1e9;border:1px solid #5b5b51;padding:12px;border-radius:6px;font-family:monospace;font-size:14px;min-height:112px}label{display:block;margin:8px 0;font-size:14px}progress{width:100%;height:14px;accent-color:var(--gold)}.statusline{min-height:45px;background:#131414;border-radius:6px;padding:10px;margin:10px 0;overflow-wrap:anywhere}.steps{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.steps span{padding:6px 10px;border:1px solid var(--line);border-radius:5px;font-size:12px;color:var(--muted)}.steps .current{color:#171511;background:var(--gold);font-weight:bold}.events{max-height:340px;overflow:auto;background:#121313;border-radius:5px}.events p{margin:0;padding:10px;border-bottom:1px solid #333;overflow-wrap:anywhere;font-size:13px}.events code{color:var(--gold)}.fault{color:var(--red)!important}.good{color:var(--green)!important}footer{margin:20px 0;color:var(--muted);font-size:13px}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;text-align:left}th,td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top;font-size:14px}th{color:var(--gold)}.machine canvas{display:block;width:100%;height:auto;border-radius:7px;border:1px solid #454840}.mini-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}.mini-grid div{border:1px solid #454840;border-radius:6px;padding:8px}.mini-grid strong{display:block;font-size:17px;color:var(--gold)}.machine small{display:block;margin-top:6px}@media(max-width:1080px){.columns{grid-template-columns:1fr 1fr}.machine{grid-column:1/-1;grid-row:1}}@media(max-width:700px){main{padding:14px}.columns{grid-template-columns:1fr}.machine{grid-column:auto;grid-row:auto}.grid{grid-template-columns:1fr 1fr}}
+</style></head><body><main>
+<header><div><div class="overline">INTELLIMAKE / STATION 7 / M4</div><h1>Machine agent console</h1><p>Original Prusa XL+ · Five-tool system · Deterministic agent</p></div><div class="tag">LOCAL SIMULATION ONLY</div></header>
+<div class="grid"><div class="tile"><small>Agent state</small><strong id="state"></strong></div><div class="tile"><small>Simulated link</small><strong id="link"></strong></div><div class="tile"><small>Simulated readiness</small><strong id="ready"></strong></div><div class="tile"><small>Simulated completed</small><strong id="count"></strong></div></div>
+<div class="columns"><section class="panel"><h2>Task request</h2><label for="preset">Load a task scenario</label><select id="preset"><option value="valid">Valid 20 mm cube</option><option value="missing">Missing recipe</option><option value="unsupported">Unsupported operation</option></select><div class="controls"><button id="load">Load new request</button></div><label for="request">Request JSON</label><textarea id="request" spellcheck="false"></textarea><div class="controls"><button class="primary" id="submit">Send task</button></div><div class="statusline" id="decision" aria-live="polite">No task yet.</div><small>Approved recipe: cube20 · Tool 1 · Prusament PLA · 0.20 mm · 15% infill.</small></section>
+<section class="panel machine"><h2>Virtual Prusa XL+ machine</h2><canvas id="printerCanvas" width="920" height="640" role="img" aria-label="Animated schematic of the five-tool Prusa XL Plus printer with growing test cube"></canvas><div class="mini-grid"><div><small>Layer</small><strong id="layers">0 / 100</strong></div><div><small>Mock nozzle</small><strong id="nozzle">—</strong></div><div><small>Mock bed</small><strong id="bed">—</strong></div></div><small id="visualNote">Illustrative cutaway; geometry, motion path and thermal values are simulated, not measured.</small></section>
+<section class="panel"><h2>Human approval & execution</h2><div class="steps" id="steps"></div><div class="controls"><button id="approve" class="primary">Approve simulation</button><button id="deny">Deny</button><button id="advance">Advance one step</button><button id="auto">Run simulated cycle</button></div><label for="progress">Simulated completion: <span id="percent">0%</span></label><progress id="progress" value="0" max="100"></progress><div class="statusline" id="fault" aria-live="polite">No fault.</div><div class="controls"><button id="toggleLink">Disconnect link</button><button id="toggleReady">Set unavailable</button><button class="danger" id="stop">Interrupt task</button><button id="reset">Reset to idle</button></div><small>Automatic demo advances one simulated layer per tick (~18 seconds total); manual step advances 25 layers. Actual slicer estimate: 16 min. Reset never starts execution.</small></section></div>
+<section class="panel"><h2>Local message bus & audit log</h2><p>Proposed MQTT topic names; messages are actually delivered inside this page by an in-memory publish/subscribe bus. No broker is connected.</p><div class="controls"><button id="export">Download session JSON</button></div><div class="events" id="events" role="log" aria-label="Agent messages"></div></section>
+<section class="panel" style="margin-top:16px"><h2>Physical commissioning findings · December 23, 2026</h2><div class="tablewrap"><table><thead><tr><th>Actual lab test</th><th>Observed result</th><th>Status</th></tr></thead><tbody><tr><td>PLA loading and purge</td><td>Tool 1 produced black purge material; operator confirmed color.</td><td class="good">Pass</td></tr><tr><td>Network ping</td><td>4/4 replies; 0% loss; 11 ms average.</td><td class="good">Pass</td></tr><tr><td>PrusaLink HTTP</td><td>Connection to port 80 timed out after 10 seconds.</td><td class="fault">Fail</td></tr><tr><td>Hostname</td><td>DNS lookup failed.</td><td class="fault">Fail</td></tr><tr><td>USB detection</td><td>Two FAT32 drives readable in Windows, not detected by printer; restart did not resolve.</td><td class="fault">Fail</td></tr><tr><td>Physical test print</td><td>No completed print observed; integration blocked.</td><td>Not executed</td></tr></tbody></table></div><p>Fault causes remain unverified. These physical observations are separate from the software simulation above.</p></section>
+<footer>No physical printer commands, credentials, external calls or live telemetry are implemented. The animated model is a schematic, not a validated motion simulation. Proposed integration and course approval remain outstanding.</footer></main>
+<script>/* IntelliMake Station 7 — deterministic M4 machine agent.
+   Local simulation only; no printer network or motion commands. */
+(function(root){
+'use strict';
+const identity=Object.freeze({agentId:'station7-prusa-xl-agent',station:7,machine:'Original Prusa XL+ 5-tool',firmwareObserved:'6.10.1',mode:'SIMULATION',capabilities:['print_test_cube'],approvedRecipe:{id:'cube20',dimensionsMm:[20,20,20],tool:1,material:'Prusament PLA',layerMm:0.2,infillPct:15,estimatedSeconds:960},liveIntegration:false});
+const topics={identity:'intellimake/station7/identity',status:'intellimake/station7/status',request:'intellimake/station7/task/request',decision:'intellimake/station7/task/decision',approval:'intellimake/station7/task/approval',result:'intellimake/station7/task/result',alert:'intellimake/station7/alert'};
+class LocalBus {
+ constructor(){this.messages=[];this.handlers={};this.seq=0}
+ subscribe(topic,handler){(this.handlers[topic]??=[]).push(handler)}
+ publish(topic,payload){const msg={seq:++this.seq,simulated:true,topic,payload:JSON.parse(JSON.stringify(payload))};this.messages.push(msg);for(const h of this.handlers[topic]||[])h(msg.payload);return msg}
+}
+class Agent{
+ constructor(bus=new LocalBus()){
+ this.bus=bus;this.online=true;this.ready=true;this.state='IDLE';this.active=null;this.progress=0;this.count=0;this.seen=new Set();this.fault=null;
+ bus.subscribe(topics.request,x=>this.evaluate(x));bus.subscribe(topics.approval,x=>this.approve(x));
+ bus.publish(topics.identity,identity);this.status('CHECK_IN');
+ }
+ status(reason){return this.bus.publish(topics.status,{agentId:identity.agentId,state:this.state,online:this.online,ready:this.ready,taskId:this.active?.id??null,progress:this.progress,count:this.count,fault:this.fault,reason})}
+ decision(id,decision,reason){this.bus.publish(topics.decision,{taskId:id??null,decision,reason});return decision}
+ result(outcome,reason){this.bus.publish(topics.result,{taskId:this.active?.id??null,outcome,reason,progress:this.progress,simulated:true})}
+ evaluate(req){
+ if(!req||typeof req!=='object'||Array.isArray(req)||typeof req.id!=='string'||!req.id.trim()||typeof req.operation!=='string'||typeof req.recipe!=='string')return this.decision(req?.id,'NEED_INFO','Required: id, operation, recipe');
+ if(this.seen.has(req.id))return this.decision(req.id,'REJECT','Duplicate task ID');
+ if(req.operation!=='print_test_cube'||req.recipe!=='cube20')return this.decision(req.id,'REJECT','Unsupported operation or recipe');
+ if(Object.keys(req).some(k=>!['id','operation','recipe'].includes(k)))return this.decision(req.id,'REJECT','Unapproved task fields');
+ if(!this.online||!this.ready||this.state!=='IDLE')return this.decision(req.id,'REJECT','Machine unavailable or busy');
+ this.seen.add(req.id);this.active={id:req.id,operation:req.operation,recipe:req.recipe};this.progress=0;this.state='AWAITING_APPROVAL';this.decision(req.id,'APPROVAL_REQUIRED','Approved recipe; operator must authorize simulation');this.status('TASK_VALIDATED');return 'APPROVAL_REQUIRED'
+ }
+ approve(msg){
+ if(!msg||typeof msg.approved!=='boolean'||typeof msg.operator!=='string'||!msg.operator.trim()||this.state!=='AWAITING_APPROVAL'||msg.taskId!==this.active?.id)return this.decision(msg?.taskId,'REJECT','No matching pending task or operator decision');
+ if(!this.online||!this.ready){this.trip('UNAVAILABLE_BEFORE_EXECUTION');return 'REJECT'}
+ if(!msg.approved){this.decision(this.active.id,'REJECT','Operator denied');this.result('DENIED','No execution');this.active=null;this.state='IDLE';this.status('DENIED');return 'DENIED'}
+ this.decision(this.active.id,'ACCEPT','Human approval: '+msg.operator);this.state='RUNNING';this.status('SIMULATED_EXECUTION_STARTED');return 'ACCEPT'
+ }
+ advance(amount=25){if(!Number.isInteger(amount)||amount<1||amount>25)return false;if(this.state!=='RUNNING')return false;if(!this.online||!this.ready){this.trip('MACHINE_UNAVAILABLE');return false}
+ this.progress=Math.min(100,this.progress+amount);if(this.progress===100){this.count++;this.state='COMPLETE';this.result('SUCCESS','Simulated cube completed; no physical print occurred');this.status('SIMULATED_COMPLETE')}else this.status('SIMULATED_PROGRESS');return true}
+ trip(reason){if(this.state==='FAULT')return;const hadActive=['RUNNING','AWAITING_APPROVAL'].includes(this.state);this.fault=reason;this.state='FAULT';this.bus.publish(topics.alert,{code:reason,taskId:hadActive?this.active?.id:null,action:'BLOCK_EXECUTION_REQUEST_HUMAN'});if(hadActive)this.result('FAILED',reason);this.status('FAULT_LATCHED')}
+ setOnline(value){this.online=Boolean(value);if(!this.online&&this.state!=='FAULT')this.trip('COMMUNICATION_LOST');else this.status('LINK_CHANGED')}
+ setReady(value){this.ready=Boolean(value);if(!this.ready&&['RUNNING','AWAITING_APPROVAL'].includes(this.state))this.trip('EQUIPMENT_UNAVAILABLE');else this.status('READINESS_CHANGED')}
+ stop(){if(['RUNNING','AWAITING_APPROVAL'].includes(this.state))this.trip('OPERATOR_INTERRUPT');return this.state}
+ reset(){if(!this.online||!this.ready||!['FAULT','COMPLETE'].includes(this.state))return false;this.state='IDLE';this.fault=null;this.active=null;this.progress=0;this.status('RESET_NO_MOTION');return true}
+ }
+ const api={Agent,LocalBus,identity,topics};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.M4=api;
+})(typeof globalThis!=='undefined'?globalThis:this);
+</script>
+<script>/* Simplified cutaway printer visualization, inspired by the lab reference photos.
+   Geometry and temperatures are illustrative. No actual kinematics or telemetry. */
+(function(root){
+'use strict';
+function draw(ctx,state){
+ const W=920,H=640;
+ const {progress=0,state:mode='IDLE',online=true,active=null}=state;
+ const A=mode==='RUNNING', F=mode==='FAULT', C=mode==='COMPLETE';
+ const pose=state.poseMode||mode, printingPose=pose==='RUNNING', finishedPose=pose==='COMPLETE';
+ const pct=Math.max(0,Math.min(100,progress));
+ // 3D axonometric transform. Model deliberately not to scale.
+ function P(x,y,z){return [404+(x*.85-y*.66)*.9,424+(x*.31+y*.35-z)*.9]}
+ function path(points,fill,stroke,width=1){
+  ctx.beginPath();points.forEach((p,i)=>{const q=P(...p);i?ctx.lineTo(...q):ctx.moveTo(...q)});ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=width;ctx.stroke()}
+ }
+ function line(a,b,col,w=1){ctx.beginPath();ctx.moveTo(...P(...a));ctx.lineTo(...P(...b));ctx.strokeStyle=col;ctx.lineWidth=w;ctx.stroke()}
+ function box(x,y,z,w,d,h,colors=['#262b2d','#3d4548','#586269'],edge='#101719'){
+  const a=[x,y,z],b=[x+w,y,z],c=[x+w,y+d,z],d0=[x,y+d,z],e=[x,y,z+h],f=[x+w,y,z+h],g=[x+w,y+d,z+h],h0=[x,y+d,z+h];
+  path([d0,c,g,h0],colors[0],edge);
+  path([b,c,g,f],colors[1],edge);
+  path([e,f,g,h0],colors[2],edge);
+ }
+ function label(str,x,y,color='#c8c9c4',size=14,weight='500'){ctx.fillStyle=color;ctx.font=weight+' '+size+'px system-ui, sans-serif';ctx.fillText(str,x,y)}
+ function callout(str,x,y,to){ctx.strokeStyle='#b69d6c';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x,y+9);ctx.lineTo(...P(...to));ctx.stroke();label(str,x,y,'#e2c68d',13,'600')}
+ ctx.clearRect(0,0,W,H);let bg=ctx.createLinearGradient(0,0,0,H);bg.addColorStop(0,'#151a1d');bg.addColorStop(1,'#0d1011');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+ // Ground shadow and station frame.
+ ctx.fillStyle='#090b0c';ctx.beginPath();ctx.ellipse(474,524,285,52,.08,0,Math.PI*2);ctx.fill();
+ const dark=['#24282b','#363b3f','#495159'],beam=['#181d21','#303940','#46525c'],metal=['#59646a','#858e92','#b1b9b9'];
+ const x0=-76,x1=350,y0=-45,y1=288,z0=15,z1=360;
+ // back posts and rear bracing
+ for(const [x,y] of [[x0,y0],[x1,y0]])box(x,y,z0,15,15,z1,beam);
+ box(x0,y0,347,441,15,16,beam);box(x0,y0,20,441,15,16,beam);
+ box(x0,y0,347,15,348,16,beam);box(x1,y0,347,15,348,16,beam);
+ // Modular bed plate; model Z under gantry represented by slow downward bed shift.
+ const cubeH=pct*.65, bedZ=(printingPose||finishedPose)?263-cubeH:76, cx=116,cy=112,cw=61,cd=61;
+ box(-28,-5,24,338,252,22,dark);box(-13,10,bedZ-7,308,227,7,metal);
+ box(-8,15,bedZ,298,217,3,['#363b3d','#4e5557','#292e31'],'#788084');
+ for(let i=1;i<4;i++){line([-8+298*i/4,15,bedZ+3],[ -8+298*i/4,232,bedZ+3],'#4b5052',.7);line([-8,15+217*i/4,bedZ+3],[290,15+217*i/4,bedZ+3],'#4b5052',.7)}
+ // Printed part: stacked visual layer lines, each from one simulated layer.
+ if(pct>0){box(cx,cy,bedZ+3,cw,cd,cubeH,['#17191c','#2d3035','#555960'],'#131518');for(let i=1;i<=Math.floor(pct);i++){const z=bedZ+3+i*.65;line([cx,cy+cd,z],[cx+cw,cy+cd,z],i%4===0?'#53565a':'#333538',.5);line([cx+cw,cy,z],[cx+cw,cy+cd,z],i%4===0?'#60646b':'#3d4245',.5)}}
+ // Tool storage: five visible docks, 1 empty while tool 1 traverses.
+ box(-7,-20,285,302,25,10,beam);
+ for(let i=0;i<5;i++){let dx=7+i*58;
+  box(dx,-12,278,37,27,9,dark);
+  if(i!==0||!printingPose){box(dx+4,-7,288,28,24,44,['#26292b','#4b5053','#697175']);line([dx+15,4,288],[dx+15,4,282],'#c9b078',3)}
+  let q=P(dx+10,-14,340);label('T'+(i+1),q[0],q[1],i===0?'#e0b96f':'#b7c2c7',12,'700');
+ }
+ // Gantry rail and tool position derived exclusively from agent's committed layer.
+ const engaged=printingPose;
+ const trace=pct===0?0:(pct-1)%8;
+ const hx=engaged?cx+7+(trace%4)*14:21;
+ const hy=engaged?cy+6+(Math.floor(trace/4))*48:7;
+ const hz=engaged?bedZ+3+cubeH:282;
+ box(-35,hy-15,303,350,15,12,metal);box(hx-13,hy-18,291,29,24,24,beam);
+ if(engaged){
+ // visual carriage linkage is stylized; nozzle aligns with current committed layer.
+ box(hx-7,hy-8,hz+28,14,15,Math.max(8,291-hz-28),metal);
+ box(hx-15,hy-15,hz+6,30,30,24,['#222629','#45494b','#747b7f']);
+ const n=P(hx+1,hy+1,hz);const n1=P(hx+1,hy+1,hz+8);ctx.strokeStyle='#d1b36c';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(...n1);ctx.lineTo(...n);ctx.stroke();
+ if(A){ctx.fillStyle='#e7ba68';ctx.beginPath();ctx.arc(n[0],n[1],3,0,7);ctx.fill()}
+ }
+ // Frame closest to viewer, keeping cutaway front open.
+ ctx.save();ctx.globalAlpha=.20;for(const [x,y] of [[x0,y1],[x1,y1]]){box(x,y,z0,15,15,z1,beam);line([x+4,y+15,z0],[x+4,y+15,z1],'#59656b',1)}
+ box(x0,y1,347,441,15,16,beam);ctx.restore();box(x0,y1,20,441,15,14,beam);
+ box(x0,22,7,45,238,11,dark);box(x1-23,24,7,45,238,11,dark);
+ // Display housing and illustrative front status lamp.
+ box(245,285,26,90,29,20,['#242729','#3d4142','#535759']);
+ path([[254,315,30],[323,315,30],[323,315,43],[254,315,43]],'#22282a','#474b4b');
+ const st=P(257,316,35);label(F?'FAULT':C?'DONE':A?'PRINT':'READY',st[0],st[1],F?'#ff9696':'#e0bd77',10,'700');
+ // External filament spool: simple cylinder facade.
+ const sp=P(351,-20,177);ctx.save();ctx.translate(...sp);ctx.rotate(-.2);ctx.fillStyle='#343a3d';ctx.beginPath();ctx.ellipse(10,0,37,44,0,0,7);ctx.fill();ctx.fillStyle='#16191b';ctx.strokeStyle='#626c70';ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(0,0,37,44,0,0,7);ctx.fill();ctx.stroke();for(let i=0;i<8;i++){ctx.rotate(Math.PI/4);ctx.fillStyle='#50575b';ctx.fillRect(-2,-31,4,15)}ctx.fillStyle='#111516';ctx.beginPath();ctx.ellipse(0,0,12,14,0,0,7);ctx.fill();ctx.restore();
+ callout('5 tool docks',75,76,[140,-7,330]);callout('Build plate',69,435,[36,171,bedZ+4]);callout(pct>0?'20 mm test cube':'Cube location',711,288,[cx+cw,cy+cd,bedZ+3+cubeH]);label('STATION 7  /  XL+ CUTAWAY',25,26,'#e0bb72',17,'700');
+ const status=A?'PRINTING — SIMULATED':F?'FAULT — MOTION FROZEN':C?'COMPLETE — SIMULATED':mode==='AWAITING_APPROVAL'?'AWAITING APPROVAL':state.ready===false?'EQUIPMENT UNAVAILABLE':'IDLE / AWAITING TASK';
+ ctx.fillStyle=F?'#743634':A?'#24483b':C?'#4b432a':'#313b40';ctx.fillRect(25,572,870,42);label(status,40,599,F?'#ffd3d3':A?'#b5f5d4':'#e5d5af',17,'700');label('LAYER '+Math.floor(pct)+' / 100',710,599,'#e5d5af',15,'600');
+ }
+ const api={draw};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.M4PrinterVisual=api;
+})(typeof globalThis!=='undefined'?globalThis:this);
+</script>
+<script>
+'use strict';
+const {Agent,LocalBus,topics}=M4,bus=new LocalBus(),a=new Agent(bus);
+const $=id=>document.getElementById(id);let seq=0,timer=null,parseMessage='',lastPose='IDLE';
+function stopTimer(){if(timer!==null){clearInterval(timer);timer=null}}
+function load(){const id='M4-'+String(++seq).padStart(3,'0'),p=$('preset').value;const req=p==='missing'?{id,operation:'print_test_cube'}:p==='unsupported'?{id,operation:'laser_cut',recipe:'cube20'}:{id,operation:'print_test_cube',recipe:'cube20'};$('request').value=JSON.stringify(req,null,2);parseMessage='';render()}
+function render(){
+ if(a.state!=='FAULT')lastPose=a.state;
+ const display={state:a.state,poseMode:lastPose,active:a.active,progress:a.progress,online:a.online,ready:a.ready};
+ M4PrinterVisual.draw($('printerCanvas').getContext('2d'),display);
+ $('layers').textContent=a.progress+' / 100';
+ $('nozzle').textContent=a.state==='FAULT'?'—':a.state==='RUNNING'?'215°C':a.state==='COMPLETE'?'Cooling':'23°C';
+ $('bed').textContent=a.state==='FAULT'?'—':a.state==='RUNNING'?'60°C':a.state==='COMPLETE'?'Cooling':'21°C';
+ $('state').textContent=a.state.replaceAll('_',' ');$('state').className=a.state==='FAULT'?'fault':'';$('link').textContent=a.online?'ONLINE':'OFFLINE';$('link').className=a.online?'good':'fault';$('ready').textContent=a.ready?'READY':'UNAVAILABLE';$('ready').className=a.ready?'good':'fault';$('count').textContent=a.count;
+ $('percent').textContent=a.progress+'%';$('progress').value=a.progress;$('fault').textContent=a.fault?'FAULT: '+a.fault+' — no further execution. Restore conditions and reset.':'No fault.';$('fault').className='statusline'+(a.fault?' fault':'');
+ const d=bus.messages.filter(m=>m.topic===topics.decision).at(-1)?.payload;$('decision').textContent=parseMessage||(d?d.decision+' — '+d.reason:'No task yet.');
+ const approval=a.state==='AWAITING_APPROVAL',running=a.state==='RUNNING';$('approve').disabled=!approval;$('deny').disabled=!approval;$('advance').disabled=!running;$('auto').disabled=!running||timer!==null;$('stop').disabled=!(running||approval);$('reset').disabled=!(['FAULT','COMPLETE'].includes(a.state)&&a.online&&a.ready);$('toggleLink').textContent=a.online?'Disconnect link':'Restore link';$('toggleReady').textContent=a.ready?'Set unavailable':'Set ready';
+ $('steps').replaceChildren(...['IDLE','AWAITING_APPROVAL','RUNNING','COMPLETE','FAULT'].map(s=>{const e=document.createElement('span');e.textContent=s.replaceAll('_',' ');if(s===a.state)e.className='current';return e}));
+ $('events').replaceChildren(...bus.messages.slice().reverse().map(m=>{const e=document.createElement('p'),c=document.createElement('code');c.textContent='#'+m.seq+' '+m.topic;e.append(c,document.createElement('br'),document.createTextNode(JSON.stringify(m.payload)));return e}));
+}
+$('load').onclick=load;$('submit').onclick=()=>{try{const obj=JSON.parse($('request').value);parseMessage='';bus.publish(topics.request,obj)}catch(e){parseMessage='Invalid JSON: '+e.message}render()};
+function approve(approved){bus.publish(topics.approval,{taskId:a.active?.id,operator:'Local demo operator',approved});render()}
+$('approve').onclick=()=>approve(true);$('deny').onclick=()=>approve(false);$('advance').onclick=()=>{a.advance();if(a.state!=='RUNNING')stopTimer();render()};
+$('auto').onclick=()=>{if(timer!==null||a.state!=='RUNNING')return;timer=setInterval(()=>{a.advance(1);if(a.state!=='RUNNING')stopTimer();render()},180);render()};
+$('toggleLink').onclick=()=>{a.setOnline(!a.online);if(a.state!=='RUNNING')stopTimer();render()};$('toggleReady').onclick=()=>{a.setReady(!a.ready);if(a.state!=='RUNNING')stopTimer();render()};
+$('stop').onclick=()=>{a.stop();stopTimer();render()};$('reset').onclick=()=>{if(a.reset())stopTimer();render()};
+$('export').onclick=()=>{const blob=new Blob([JSON.stringify({mode:'SIMULATION',exportedAt:new Date().toISOString(),messages:bus.messages},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),e=document.createElement('a');e.href=url;e.download='M4_Station7_Simulated_Session.json';e.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+load();
+</script></body></html>

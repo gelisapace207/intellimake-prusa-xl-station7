@@ -1,0 +1,39 @@
+{
+  "transport": "MOCK CLIENT ONLY — no MQTT wire or MIX verification",
+  "passed": 8,
+  "total": 8,
+  "checks": [
+    {
+      "name": "Startup fails closed",
+      "result": "PASS"
+    },
+    {
+      "name": "Subscribe and explicit reset",
+      "result": "PASS"
+    },
+    {
+      "name": "Retained requests ignored",
+      "result": "PASS"
+    },
+    {
+      "name": "Request validation and approval",
+      "result": "PASS"
+    },
+    {
+      "name": "Successful simulated result",
+      "result": "PASS"
+    },
+    {
+      "name": "Connection loss freezes and reconnect does not restart",
+      "result": "PASS"
+    },
+    {
+      "name": "Malformed payload requests information",
+      "result": "PASS"
+    },
+    {
+      "name": "Only task request is subscribed; simulation-only outputs",
+      "result": "PASS"
+    }
+  ]
+}
